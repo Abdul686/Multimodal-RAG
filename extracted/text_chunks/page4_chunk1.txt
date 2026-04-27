@@ -1,0 +1,8 @@
+• Performance measure P : percentage of digits classiﬁed correctly
+• Training experience E: dataset of digits given classiﬁcations, e.g., MNIST4
+3Tom M Mitchell et al. “Machine learning.
+1997”.
+In: Burr Ridge, IL: McGraw Hill 45.37 (1997),
+pp. 870–877.
+4Yann LeCun et al. “Gradient-based learning applied to document recognition”. In: Proceedings of the
+IEEE 86.11 (1998), pp. 2278–2324.

@@ -1,0 +1,21 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 15
+• Likelihood
+• Squared Error/MSE
+• L-norms
+• Utility
+• Fitness
+• . . .
+But more on other metrics in future lectures.
+1.9
+Diﬀerent Motivations for Studying Machine Learning
+There are several diﬀerent motivations or approaches we take when are studying ML. While
+the following bullet points attempt an overall categorization, there are many exceptions:
+• Engineers: Focus on developing systems with high predictive performance for real-
+world problem solving
+• Mathematicians, computer scientists, and statisticians: understanding properties of
+predictive models and modeling approaches
+• Neuroscientists: understanding and modeling how a brain and intelligence works
+Note that machine learning was originally inspired by neuroscience, when the ﬁrst attempt
+of an artiﬁcial neuron, the McCulloch-Pitts Neuron10, was modeled after a biological neuron

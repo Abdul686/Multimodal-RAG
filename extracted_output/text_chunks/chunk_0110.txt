@@ -1,0 +1,4 @@
+NumPy and SciPy.
+The Python-topics we will make use of in this course are the following:
+• Python, IPython / Jupyter Notebooks
+• NumPy, SciPy, Matplotlib, Scikit-learn, Pandas

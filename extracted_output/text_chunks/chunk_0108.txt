@@ -1,0 +1,11 @@
+CNNs (Deep Learning)
+RNNs (Deep Learning)
+Training Neural Nets: “Tricks of the Trade”
+1.13
+Software
+We will talk more about software in upcoming lectures, but at this point, I want to provide
+a brief overview of the “Python for scientiﬁc computing” landscape.
+Figure 15:
+Scientiﬁc Python packages, some of which we will discuss in class.
+(Image
+by Jake VanderPlas; Source: https://speakerdeck.com/jakevdp/the-state-of-the-stack-scipy-2015-

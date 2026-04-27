@@ -1,0 +1,7 @@
+Training/ﬁtting a classiﬁcation or regression model typically involves the use of an optimiza-
+tion algorithms that optimizes an objective function (e.g., maximizing the log-likelihood or
+minimizing mean squared error). Some of the methods that we will cover in this course are
+the following:
+• Combinatorial search, greedy search (e.g., decision trees over, not within nodes);
+• Unconstrained convex optimization (e.g., logistic regression);
+• Constrained convex optimization (e.g., SVM);

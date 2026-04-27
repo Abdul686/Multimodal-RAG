@@ -1,0 +1,21 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 19
+Date
+Description
+Na¨ıve Bayes Classiﬁcation
+Part VI: Regression and Unsupervised Learning
+Regression Analysis
+Clustering
+Part VII: Artiﬁcial Neural Networks
+Perceptron
+Adaline & Logistic Regression
+SVM
+Multilayer Perceptron
+Part VIII: Deep Learning
+Intro to TensorFlow, PyTorch
+CNNs (Deep Learning)
+RNNs (Deep Learning)
+Training Neural Nets: “Tricks of the Trade”
+1.13
+Software

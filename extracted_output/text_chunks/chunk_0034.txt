@@ -1,0 +1,34 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 19
+Date
+Description
+Na¨ıve Bayes Classiﬁcation
+Part VI: Regression and Unsupervised Learning
+Regression Analysis
+Clustering
+Part VII: Artiﬁcial Neural Networks
+Perceptron
+Adaline & Logistic Regression
+SVM
+Multilayer Perceptron
+Part VIII: Deep Learning
+Intro to TensorFlow, PyTorch
+CNNs (Deep Learning)
+RNNs (Deep Learning)
+Training Neural Nets: “Tricks of the Trade”
+1.13
+Software
+We will talk more about software in upcoming lectures, but at this point, I want to provide
+a brief overview of the “Python for scientiﬁc computing” landscape.
+Figure 15:
+Scientiﬁc Python packages, some of which we will discuss in class.
+(Image
+by Jake VanderPlas; Source: https://speakerdeck.com/jakevdp/the-state-of-the-stack-scipy-2015-
+keynote?slide=8). The graphic is structured in terms of “low level” to “high level.” For example,
+NumPy is a numerical array library for Python. SciPy is a package with scientiﬁc computing func-
+tions that extends/depends on NumPy. Scikit-learn is a machine learning library that uses both
+NumPy and SciPy.
+The Python-topics we will make use of in this course are the following:
+• Python, IPython / Jupyter Notebooks
+• NumPy, SciPy, Matplotlib, Scikit-learn, Pandas

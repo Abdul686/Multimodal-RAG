@@ -1,0 +1,34 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 3
+Figure 2: Examples of digits from the MNIST database
+1.2
+Applications of Machine Learning
+After the ﬁeld of machine learning was “founded” more than a half a century ago, we can
+now ﬁnd applications of machine learning in almost every aspect of hour life.
+Popular
+applications of machine learning include the following:
+• Email spam detection
+• Face detection and matching (e.g., iPhone X)
+• Web search (e.g., DuckDuckGo, Bing, Google)
+• Sports predictions
+• Post oﬃce (e.g., sorting letters by zip codes)
+• ATMs (e.g., reading checks)
+• Credit card fraud
+• Stock predictions
+• Smart assistants (Apple Siri, Amazon Alexa, . . . )
+• Product recommendations (e.g., Netﬂix, Amazon)
+• Self-driving cars (e.g., Uber, Tesla)
+• Language translation (Google translate)
+• Sentiment analysis
+• Drug design
+• Medical diagnoses
+• . . .
+While we go over some of these applications in class, it is a good exercise to think about
+how machine learning could be applied in these problem areas or tasks listed above:
+• What is the desired outcome?
+• What could the dataset look like?
+• Is this a supervised or unsupervised problem, and what algorithms would you use?
+(Something to revisit later in this semester.)
+• How would you measure success?
+• What are potential challenges or pitfalls?

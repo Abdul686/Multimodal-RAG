@@ -1,0 +1,7 @@
+1.11.2
+Machine Learning, AI, and Deep Learning
+Artiﬁcial intelligence (AI) was created as a subﬁeld of computer science focussing on solving
+tasks that humans are good at (for example, natural language processing, image recognition).
+Or in other words, the goal of AI is to mimick human intelligence.
+There are two subtypes of AI: Artiﬁcial general intelligence (AGI) and narrow AI. AGI refers
+to an intelligence that equals humans in several tasks, i.e., multi-purpose AI. In contrast,

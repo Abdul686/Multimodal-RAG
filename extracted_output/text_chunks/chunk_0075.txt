@@ -1,0 +1,6 @@
+on that dataset. In practice, we are often interested in the generalization performance of
+a model, which is the performance on new, unseen data that has the same distribution as
+the training data. The simplest way to estimate the generalization accuracy is to compute
+the accuracy on a reasonably sized unseen dataset (e.g., the test dataset that we set aside).
+However, there are several diﬀerent techniques to estimate the generalization performance
+which have diﬀerent strengths and weaknesses.

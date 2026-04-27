@@ -1,0 +1,20 @@
+• Analogizers: e.g., support vector machines
+Figure 11: 5 Tribes of Machine Learning. REPR=Representation, EVAL.=Evaluation metric,
+OPTIMIZ.=Optimization algorithm. (Source: Pedro Domingos, The Master Algorithm)
+1.8
+Components of Machine Learning Algorithms
+As it was already indicated in the ﬁgure of Pedro Domingo’s 5 Tribes of Machine Learning,
+there are several diﬀerent components of machine learning algorithms.
+Representation. The ﬁrst component is the “representation,” i.e., which hypotheses we
+can represent given a certain algorithm class.
+Optimization. The second component is the optimization metric that we use to ﬁt the
+model.
+Evaluation. The evaluation component is the step where we evaluate the performance of
+the model after model ﬁtting.
+To extend this list slightly, these are the following 5 steps that we want to think about when
+approaching a machine learning application:
+1. Deﬁne the problem to be solved.
+2. Collect (labeled) data.
+3. Choose an algorithm class.
+4. Choose an optimization metric for learning the model.
+5. Choose a metric for evaluating the model.

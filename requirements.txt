@@ -1,0 +1,37 @@
+pymupdf
+pillow
+langchain
+langchain-community
+faiss-cpu
+numpy
+tqdm
+ollama
+
+# Embeddings / Retrieval
+sentence-transformers
+scikit-learn
+rank-bm25
+
+# Tables & PDFs
+pdfplumber
+pandas
+tabulate
+
+# Vision
+torch
+transformers
+opencv-python
+
+# Utilities
+python-dotenv
+rich
+orjson
+accelerate
+tiktoken
+
+# Groq vision extraction
+groq
+httpx
+langchain-text-splitters
+streamlit
+

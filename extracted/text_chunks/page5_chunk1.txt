@@ -1,0 +1,6 @@
+• What is the desired outcome?
+• What could the dataset look like?
+• Is this a supervised or unsupervised problem, and what algorithms would you use?
+(Something to revisit later in this semester.)
+• How would you measure success?
+• What are potential challenges or pitfalls?

@@ -1,0 +1,6 @@
+program that implements a set of rules devised by domain experts. Now, hand-crafting rules
+can be very laborious and time consuming. The ﬁeld of machine learning then emerged as
+a subﬁeld of AI – it was concerned with the development of algorithms so that computers
+can automatically learn (predictive) models from data.
+Assume we want to develop a program that can recognize handwritten digits from images.
+One approach would be to look at all of these images and come up with a set of (nested) if-

@@ -1,0 +1,556 @@
+[
+  {
+    "id": "9ee63bc8-aad7-4d87-908b-aacde8529bb1",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nEnterprise Mobile Management (EMM) Policies\nBest Practices Guide"
+  },
+  {
+    "id": "3fef3e7d-0e08-4710-bc7e-19ff44c81e3c",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nCopyright © 2016 Fiberlink, an IBM Company. All rights reserved. Information in this document is subject to change without notice. The software described in this document\nis furnished under a license agreement or nondisclosure agreement. The software may be used or copied\nonly in accordance with the terms of those agreements."
+  },
+  {
+    "id": "93d94956-f1ef-4ea7-b058-299caa3af015",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "The software may be used or copied\nonly in accordance with the terms of those agreements. No part of this publication may be reproduced,\nstored in a retrieval system, or transmitted in any form or any means electronic or mechanical, including\nphotocopying and recording for any purpose other than the purchaser’s personal use without the written\npermission of Fiberlink Communications Corporation. All brands and their products are trademarks or registered trademarks of their respective holders and should\nbe noted as such. Fiberlink\n1787 Sentry Parkway West\nBlue Bell, PA 19422\nMay 2016\n2"
+  },
+  {
+    "id": "8caf1a25-e265-47eb-827c-75d4b8299477",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 3,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nTable of Contents\nIntroduction ....................................................................................................................4\nBest Practice #1: Know Your Industry’s Regulations ....................................................................4\nBest Practice #2: Require Passcodes .......................................................................................5\nThe Options .................................................................................................................5\nTypes of Passcodes ....................................................................................................5\nMinimum Length .......................................................................................................5\nPasscode Expiration ...................................................................................................5\nPasscode Reuse ........................................................................................................5\nOur Recommendations....................................................................................................5\nHow MaaS360 Helps .......................................................................................................6\nBest Practice #3: Enforce Encryption ......................................................................................7\nOur Recommendations....................................................................................................7\nHow MaaS360 Helps .......................................................................................................7\nBest Practice #4: Restrict Device Features as Necessary ...............................................................8\nOur Recommendations....................................................................................................8\nHow MaaS360 Helps .......................................................................................................8\nBest Practice #5: Keep a Watchful Eye on Apps .........................................................................9\nOur Recommendations....................................................................................................9\nHow MaaS360 Helps .......................................................................................................9\nBest Practice #6: Use a FIPS-Compliant Container for Email and Content ..........................................10\nOur Recommendations....................................................................................................10\nHow MaaS360 Helps .......................................................................................................10\nBest Practice #7: Distribute Settings Over the Air (OTA)...............................................................11\nOur Recommendations....................................................................................................11\nHow MaaS360 Helps .......................................................................................................12\nBest Practice #8: Warn First, Then Remediate Policy Violations .....................................................12\nOur Recommendations....................................................................................................12\nHow MaaS360 Helps .......................................................................................................13\nBest Practice #9: Test Your Policies .......................................................................................13\nHow MaaS360 Helps .......................................................................................................13\nBest Practice #10: Monitor Your Devices ..................................................................................14\nOur Recommendations....................................................................................................14\nHow MaaS360 Helps .......................................................................................................14\n3"
+  },
+  {
+    "id": "e4512521-b96f-4c1a-80a7-dd8d6cba599e",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nIntroduction\nThis document is designed to provide you with Enterprise Mobility Management (EMM) best practices we’ve\ndeveloped while working with our extensive customer base. It will also demonstrate how MaaS360 can help you secure your mobile environment. MaaS360 is designed to give you maximum control over mobile devices, so you can reduce risks to your\ncorporate data without jeopardizing employee productivity. It will watch over your devices, both employee-\nowned and those provided by the corporation, making sure they comply with corporate security policies."
+  },
+  {
+    "id": "4fc864bc-86c4-4fdd-a686-7e9100378f47",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "You can set it up so that you don’t have to do anything if devices fall out of compliance—MaaS360 can take\naction automatically. Some of these actions include:\n• Warning the administrator that there could be a problem\n• Sending a message telling the user to do something\n• Preventing the user from accessing his corporate email account from his device\n• Wiping corporate data, apps and documents from the device while leaving personal data untouched\nFor example, you can create a policy listing restricted, approved and required apps for your users."
+  },
+  {
+    "id": "8357229b-6752-48af-9e50-767b8a2bde67",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "If they\nare out of compliance, the device can be restricted from accessing corporate email accounts, Wi-Fi, and the\nVPN after 24 hours. You can then assign this policy to all the active Android devices that have reported in to\nMaaS360 in the last seven days. Best Practice #1: Know Your Industry’s Regulations\nMany of your decisions will be grounded in the regulations for your industry."
+  },
+  {
+    "id": "2ce0a4b7-95c8-4a3b-a4cc-0acc3729fb4f",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "For example, if you are in the Healthcare industry, you’ll need to comply with the requirements of the\nHealth Insurance Portability and Accountability Act of 1996 (HIPAA) and the Health Information Technology\nfor Economic and Clinical Health Act (HITECH Act). Armed with this knowledge you can set up your policies. Most companies only have a few policies:\n1. Corporate devices\n2. Personal devices\n3. iOS devices\n4. Android devices\nKeep it simple. Many of your settings will be the same for each policy, because the requirements of your\nindustry will be the same. 4"
+  },
+  {
+    "id": "2be4ee21-c0e3-4de9-a424-e21515456956",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #2: Require Passcodes\nOf all the ways to protect your devices, requiring passcodes probably gets you the greatest results with the\nleast effort. Small devices like tablets and smartphones are easy to lose, so the chances of them ending up\nin someone else’s hands are pretty good. Passcodes also help enforce encryption on a number of devices. Note: If you are developing a pure BYOD strategy with a containerized approach, you may forego the\ndevice passcode for a container passcode or make a less stringent device passcode to help gain user\nadoption."
+  },
+  {
+    "id": "6ec745e3-6da0-4570-a607-540a273ff167",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "The Options\nTypes of Passcodes\nName Description Example\nSimple Repeating, ascending or descending values 1111, 2233, 1234, 0987, xyz\nNumeric Requires at least one number 184, 1066, 1490, xyz1\nAlphanumeric Requires at least one letter and one itbgc11, g2t, pick1e\nnumber\nComplex, Alphanumeric Requires at least one letter, one number, Tlso4r#, wntg?stio2F, R!h9\nwith Special Characters and a special character. May also require at\nleast one uppercase and one lowercase\nletter\nPattern Android only."
+  },
+  {
+    "id": "3c31f218-8436-491d-9e11-03074dc86767",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "May also require at\nleast one uppercase and one lowercase\nletter\nPattern Android only. The device displays rows of\ndots, and the user slides his finger across\nthem in a certain order to gain access\nMinimum Length\nYou can have passcodes from one to sixteen characters long. Longer passcodes are more secure, but if you\nrequire your users to have very long passcodes your users will have trouble remembering them. Passcode Expiration\nYou can require your users to enter a new passcode after a specified period of time. When time’s up, they’ll\nhave to change it."
+  },
+  {
+    "id": "c4f2a9e2-1588-41c9-bcd4-3cd85d97de5f",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "When time’s up, they’ll\nhave to change it. Passcode Reuse\nYou can prevent your users from using the same two or three passcodes over and over. Our Recommendations\n1. Require passcodes on all devices that will access corporate resources. Passcodes are your first line of\ndefense. 2. The most secure passcodes are complex. We recommend requiring your users to have alphanumeric\npasswords with at least one uppercase and one lowercase letter, even though your industry may not\nrequire them yet. 3. We recommend that passcodes be at least four or five characters long. 5"
+  },
+  {
+    "id": "a1370b12-a42c-4270-b85e-1007c07b560d",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "MaaS360.com\n4. We recommend that you set up passcode expiration. 5. Requiring a different passcode every time they change it is probably overkill, but you should set up\nsome reuse restrictions. Use your industry’s rules and regulations as your guide. How MaaS360 Helps\nMaaS360 allows you to set up passcode policies quickly and easily. We’ve found that most of our customers\ndon’t need many. We provide two default policies to help you: one for iOS devices and one for Androids. To make your changes, just edit one of MaaS360’s default policies. There are even more options than we\ndiscussed above."
+  },
+  {
+    "id": "9a56cebb-2364-4bf0-a081-1d9a15f092c1",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "There are even more options than we\ndiscussed above. These will come in handy if your industry has very stringent passcode requirements. With a few clicks you can make your passcode policy a reality. 6"
+  },
+  {
+    "id": "161fd067-e04d-45ac-b42b-07d081f770dd",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #3: Enforce Encryption\nApple’s iOS provides block-level encryption on all devices that are 3GS and higher. When a user sets up a\npasscode, however, it starts using the file-level encryption data protection element. As a result, if you are\nrequiring your users to protect their iOS devices with a passcode, you don’t really need to worry about\nencryption. iOS will handle it automatically. Google’s Android operating system is a different matter. Some devices don’t support encryption at all\n(usually the earlier models and operating system versions)."
+  },
+  {
+    "id": "31d8a5b6-0374-467c-867e-b142cc316201",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "To enforce encryption, you might have to refuse\nto support some Android devices or use our compliance rules to monitor OS version or encryption. Note: If you are developing a pure BYOD strategy with a containerized approach, you may forego the\ndevice encryption in favor of the containerized encryption. Our Recommendations\nEncryption is a must-have. You may encounter some resistance if you don’t support devices that cannot be\nencrypted, but it’s worth it in the end to know that your data is safe."
+  },
+  {
+    "id": "728432bf-fedb-45a1-a029-152f0b50b4c2",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "We recommend you prevent any devices that cannot be encrypted from connecting to your corporate\nresources. How MaaS360 Helps\nMaaS360 can identify the Android devices that cannot be encrypted. You can also use MaaS360’s Compliance Engine to block devices from accessing corporate resources. 7"
+  },
+  {
+    "id": "f3c82ca1-e955-4bf8-8314-705b22809ae5",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #4: Restrict Device Features as Necessary\nIf your industry requires it, you may need to disable certain features on the devices. For example, you\nmight want to disable cameras to protect proprietary information if your users work in a plant. The operating system and device vendor makes a difference here, too, because device features are\ndifferent. For example, you may want to prevent iOS users from storing data to iCloud or from accessing Siri\nwhen the device is locked."
+  },
+  {
+    "id": "2c240161-8581-44ae-b043-29382ac970c9",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "Our Recommendations\nIf these devices are owned by your employees, not given out by the company, you may want to restrict as\nlittle as possible."
+  },
+  {
+    "id": "b0347941-b5a0-4ee6-9afb-2cb3a6cf67b6",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "We recommend restricting:\n• Accessing Siri when the device is locked\n• Bluetooth (or making it non-discoverable)\n• Mock locations\n• Syncing documents to iCloud (although we don’t recommend restricting backing up other things to\niCloud or syncing using Photo Stream )\n• Camera, screen captures, and YouTube if it is required for your industry\n• On iOS devices, we recommend the following settings for Safari:\n• Leave the fraud warnings on\n• Block pop-ups\n• Accept cookies only from visited sites\nHow MaaS360 Helps\nMaaS360 provides a number of choices for your devices."
+  },
+  {
+    "id": "f352d0c1-edb4-4b35-b3ed-5307f72947c7",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "You can quickly and easily put into place the\nsafeguards to protect devices. MaaS360 has even more choices than we’ve discussed, so you can make sure you’re in compliance with your\nindustry’s requirements. 8"
+  },
+  {
+    "id": "f78b76f4-18ed-4969-850c-1a576b2161a9",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 9,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #5: Keep a Watchful Eye on Apps\nApps can improve productivity enormously, but they can also open up your organization to risks. Some apps\nlike Dropbox allow your users to store documents outside your span of control. It makes things easier for\nthem, but what happens if the employees leave the company? It might make sense for you to restrict some apps, depending on what is dictated by your industry or\ncorporate security policies. You might also want to allow other apps."
+  },
+  {
+    "id": "0637780b-5793-42bd-8be4-d0d468b5c1e2",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 9,
+    "chunk_type": "text",
+    "text": "You might also want to allow other apps. Some of our customers also require\nemployees to have the same collaboration tools so teams can work together. Our Recommendations\n1. Use your EMM solution to restrict, allow and require apps you need to encourage productivity while\nkeeping your corporate data safe. 2. If your EMM solution has one, use a corporate app catalog to push helpful apps to your users. 3. Use VPP to help ease deployment of public apps on your iOS devices. 4."
+  },
+  {
+    "id": "51106ee8-7487-4cb9-9ec3-b596efea9ebe",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 9,
+    "chunk_type": "text",
+    "text": "3. Use VPP to help ease deployment of public apps on your iOS devices. 4. If you are using Enterprise apps in your environment, we recommend further securing the apps using\napp wrapping or SDK technology to prevent data leakage or even give access to resources behind the\ncorporate firewall. How MaaS360 Helps\nPolicies allow you to specify restricted, allowed and required apps. 9"
+  },
+  {
+    "id": "cb54d055-4374-4e39-8c4c-9d46280c5e49",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nMaaS360 also offers an App Catalog that you\ncan use to push market or enterprise apps\ndirectly to your devices. The App Catalog is set up so it keeps\npersonal apps separate from corporate\napps. That way, when an employee leaves\nthe company, you can easily remove all the\ncorporate apps without touching any of the\npersonal ones."
+  },
+  {
+    "id": "47c6b0e1-520e-4243-9dc8-f2617980646c",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "Best Practice #6: Use a FIPS-Compliant Container for Email and Content\nWith the right container, you can encrypt emails and attachments, prevent unauthorized backups, prevent\ncopying and pasting contacts or emails, and can block attachments from Android devices. It also gives your\nusers a consistent experience, even if they are on different versions of Android. Our Recommendations\n1. Block native email capabilities on the device\n2. Block Gmail\n3. Encrypt emails\n4. Encrypt attachments\nThere’s an added bonus, too: it’s easier to remove corporate settings when employees leave the company."
+  },
+  {
+    "id": "e1ae7220-1bd4-47b6-92fb-fcca4ee4347a",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "How MaaS360 Helps\nMaaS360 Secure Productivity Suite provides a secure container so users can manage all their emails,\ncontacts, calendars, documents, Intranet access and file management suites, like SharePoint, Fileshare and\nOneDrive. Policies control the movement of data, and you can restrict sharing by users, forwarding of\nattachments, and copying and pasting. Devices that are lost or stolen can be selectively wiped to remove\ncorporate data. 10"
+  },
+  {
+    "id": "c7475a30-b6d4-497f-9423-92afcf5774c2",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #7: Distribute Settings Over the Air (OTA)\nYour wireless network, VPN and passcode settings will likely be the same for all your users. Configuring\nthem all individually would be a lot of extra time and trouble for your IT department. Some EMM solutions\nwill let you create settings once and then push them to your users. Our Recommendations\nUse a policy to push your wireless network, VPN and passcode settings to your users. If you push them OTA,\nyou won’t have to touch each device. That can save your IT department a great deal of time and effort."
+  },
+  {
+    "id": "22479f91-8df4-40ac-9043-b98978a6d7aa",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "chunk_type": "text",
+    "text": "That can save your IT department a great deal of time and effort. There’s an added bonus, too: you don’t have to track down all your users and get their devices. When someone leaves the company, you can remove their access and data the same way. You don’t need to\ntry to track down someone’s personal device as they’re leaving—just remove the settings and information\nremotely. 11"
+  },
+  {
+    "id": "7cdbf2b8-de7f-4e94-848f-9281c1a20fa2",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 12,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nHow MaaS360 Helps\nMaaS360 allows you to set up these profiles for your users in minutes. Then you can push them to your users\nOTA. When someone leaves the company, you can remove the profiles remotely, using the Remote Control\naction. Best Practice #8: Warn First, Then Remediate Policy Violations\nWhen your users do something that puts them out of compliance, it’s a good idea to give them some kind of\nnotice."
+  },
+  {
+    "id": "1bdca647-5db6-4e9c-97e8-9b83a9f761ca",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 12,
+    "chunk_type": "text",
+    "text": "Although you have the ability to take action right away, a better approach is to send them a\nmessage and let them remediate the noncompliance on their own before enforcing a more restrictive\naction. Our Recommendations\nSet up device management options to automatically handle out of compliance situations. Send users a\nmessage explaining the company’s policy and why they are out of compliance with it. In most cases, you can\ngive them some time to fix the problem before taking action (although there are exceptions)."
+  },
+  {
+    "id": "382688dc-2f29-49a9-a3ee-dcc4843dc639",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 12,
+    "chunk_type": "text",
+    "text": "Your EMM solution should be able to do all this automatically, without your IT department having to learn of\nthe problem and then take action. 12"
+  },
+  {
+    "id": "01f108df-54cc-4f78-b114-6a24b5c7cb4a",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 13,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nHow MaaS360 Helps\nWith MaaS360’s Compliance Engine you can set up nested automatic enforcement actions with multiple\nmessages. You can set up enforcement actions for a number of scenarios. Each one can be handled differently—\neverything from a sending a simple email to the Administrator to remotely performing a selective wipe. Best\nof all, this can be done without your IT department’s involvement. Best Practice #9: Test Your Policies\nBefore you deploy a policy to any of your users, you should first deploy it to test users. This is especially\nimportant if you have a lot of users."
+  },
+  {
+    "id": "a5069646-d17a-4096-942e-7749559e11e0",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 13,
+    "chunk_type": "text",
+    "text": "This is especially\nimportant if you have a lot of users. How MaaS360 Helps\nMaaS360 allows you designate a group of users as test users. With a few clicks you can deploy a new policy\nto those devices so the users can experiment with it. If there’s a problem, you can roll back the policy and\nedit it. If not, you can publish the policy to the actual users. 13"
+  },
+  {
+    "id": "e5116188-f18b-4497-99e5-9bd06ee1ece9",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "chunk_type": "text",
+    "text": "MaaS360.com\nBest Practice #10: Monitor Your Devices\nAfter your policies are in place, you’ll want to make sure your users are following them. Our Recommendations\nYour EMM solution should provide you with statistics on how secure your environment is. You can set up\nalerts to see how many devices are out of compliance, and which devices they are. How MaaS360 Helps\nThe Home page displays My Alert Center, a dashboard of important information that you can customize to\nmeet the needs of your organization. The alerts are red, green or blue."
+  },
+  {
+    "id": "0049ecc1-39ae-4faf-974b-76935bd161c3",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "chunk_type": "text",
+    "text": "The alerts are red, green or blue. Security alerts can be red or green, depending on if the situation needs\nattention. Information alerts are blue. When you know which devices are out of compliance, you can take the appropriate action, based on your\nindustry’s rules and regulations. 14"
+  },
+  {
+    "id": "9a51cf91-f6e1-48fb-8da5-ab0ccd250d8a",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "chunk_type": "image_caption",
+    "image_id": "a0f3ea89-cc06-45c3-ab8d-8300144adca3",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\a0f3ea89-cc06-45c3-ab8d-8300144adca3.jpeg",
+    "text": "The image shows a section of a corporate PDF document with a heading that reads \"Device Security.\" There is a checkbox with the label \"Enforcement Device Encryption.\" Below this, there's a note indicating that encryption is required on all devices by default and will be automatically enabled for devices equipped with 8-digit alphanumeric codes. The text suggests that if a user needs to enable encryption manually, they can do so using the SD Card Enrollment tab. There are two distinct columns visible; one is titled \"Enforcement Device Encryption,\" which has a checkbox next to it, and another column titled \"Device Encryption,\" with a note stating that no device encryption is currently enabled on it."
+  },
+  {
+    "id": "01da6e8f-6235-4314-9374-d1609e312bfd",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "chunk_type": "image_caption",
+    "image_id": "dadc9a99-5a5c-484a-aad8-2fee528d308d",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\dadc9a99-5a5c-484a-aad8-2fee528d308d.jpeg",
+    "text": "The image shows a computer screen with a file open in Adobe Photoshop. In the file, there is a user interface with several panels displaying graphic layers, adjustment layers, and properties panels. There are also some tools and brushes visible on the toolbar at the top. Additionally, there is a watermark indicating that the image contains text, data, UI elements, diagrams, or charts; however, I am unable to provide more specific details due to the watermark's restrictions."
+  },
+  {
+    "id": "016333e4-7535-4571-9f36-0d936c797095",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 9,
+    "chunk_type": "image_caption",
+    "image_id": "f51512ac-6cbf-4c20-8927-6df4d0df0a7d",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\f51512ac-6cbf-4c20-8927-6df4d0df0a7d.jpeg",
+    "text": "The image appears to be a screenshot of a computer screen displaying a user interface with various options related to software applications. At the top, there's a section titled \"Configured Applications,\" and below it is a list of icons or shortcuts representing different applications. One application is highlighted and labeled \"Configured Applications.\" Another section below lists \"Applications Name\" and \"Region.\"\n\nIn the center of the screen, there are two blocks with text that seem to be error messages: \"Configure Region not allowed\" and \"Configure Region is prohibited,\" suggesting a restriction on configuring certain settings. There's also a small window with instructions or text at the bottom of the screen, but it's partially obscured by other elements.\n\nThe user interface has a modern design with a simple layout. The overall style suggests a professional or corporate context, possibly related to IT management or software configuration within an organization."
+  },
+  {
+    "id": "45017990-6958-42e6-8123-1e1478d936a1",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 10,
+    "chunk_type": "image_caption",
+    "image_id": "49316b27-57e1-4936-a411-9b446e29b286",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\49316b27-57e1-4936-a411-9b446e29b286.jpeg",
+    "text": "The image shows two smartphones displaying a screenshot of a web page with a search engine result. The website is not fully loaded but enough information can be discerned. It appears to be a comparison of mobile devices. There are navigation tabs at the bottom: \"Shop,\" \"Blog,\" and \"Support.\" The interface elements suggest a commercial or promotional purpose for the app, possibly showcasing the search results as part of an advertisement or demonstration of a product."
+  },
+  {
+    "id": "5bd77b94-9220-41b1-b8c8-7759ba75647a",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "chunk_type": "image_caption",
+    "image_id": "1ca679a4-625b-47fb-9387-9778c04db128",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\1ca679a4-625b-47fb-9387-9778c04db128.jpeg",
+    "text": "[Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "2d08e90f-acc7-4b40-b700-9d07f0caf41c",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "chunk_type": "image_caption",
+    "image_id": "d0035466-6e5d-44e6-a96c-ffb2051c12e3",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\d0035466-6e5d-44e6-a96c-ffb2051c12e3.jpeg",
+    "text": "[Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "6112eb94-24b5-42ca-b3f7-938a5ac3f3fe",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "chunk_type": "image_caption",
+    "image_id": "0feaf008-c510-42e0-a3ae-18a66c7d4e45",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\0feaf008-c510-42e0-a3ae-18a66c7d4e45.jpeg",
+    "text": "[Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "cd9a6f31-b53b-44d5-a0cd-a368d3b62e4e",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 12,
+    "chunk_type": "image_caption",
+    "image_id": "f0959064-7c46-492a-9f88-34dcee0f5eef",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\f0959064-7c46-492a-9f88-34dcee0f5eef.jpeg",
+    "text": "[Image on page 12 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "bbf74ace-c875-498d-a312-5c6879724196",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 13,
+    "chunk_type": "image_caption",
+    "image_id": "0756fa6b-7d22-4dc8-a7cc-1435d5da54ae",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\0756fa6b-7d22-4dc8-a7cc-1435d5da54ae.jpeg",
+    "text": "[Image on page 13 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "49b45646-279b-44e5-ada2-500ba4bd1be9",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "chunk_type": "image_caption",
+    "image_id": "2a45bf74-cd9e-430c-90b2-1a79c5a9e063",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\2a45bf74-cd9e-430c-90b2-1a79c5a9e063.jpeg",
+    "text": "[Image on page 14 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]"
+  },
+  {
+    "id": "039e1a60-824a-406c-ada5-5d828ad9de41",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "chunk_type": "image_caption",
+    "image_id": "ee616403-c980-43ae-84bf-988e6e849bc0",
+    "image_path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\ee616403-c980-43ae-84bf-988e6e849bc0.jpeg",
+    "text": "The image is a screenshot of a computer screen displaying a spreadsheet with rows of data. Each row seems to contain information about individual items, possibly related to sales or inventory, with columns labeled \"Item Number,\" \"Date,\" \"Type,\" \"Name,\" and \"Quantity.\" There are also numbers present in the spreadsheet, which are likely representing quantities for each item listed. The user interface indicates that the image is a screenshot of a software application with menus at the top showing \"File,\" \"Edit,\" \"View,\" \"Insert,\" and other typical functions. Additionally, there's a search bar at the top right corner, suggesting functionality for searching within the spreadsheet."
+  },
+  {
+    "id": "9b60950b-74d1-4be1-a6d4-7b2aaea58ea5",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "MaaS360 Technical Support Guide\nTable of Contents\nWelcome ...................................................................................................................................................... 2\nPurpose of this document ................................................................................................................. 2\nRoles and responsibilities ......................................................................................................................"
+  },
+  {
+    "id": "09294386-9209-427f-aaf9-c529803e59f4",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "3\nGetting started with MaaS360 Technical Support ....................................................................... 4\nOverview ................................................................................................................................................. 4\nThree contacts ...................................................................................................................................... 4\nPending client action .........................................................................................................................."
+  },
+  {
+    "id": "ce1c51af-052b-41f5-969f-97e6a1af9483",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "4\nReporting a problem ................................................................................................................................ 4\nBefore calling Customer Support .................................................................................................. 4\nDefine the problem ............................................................................................................................. 4\nGather background information ....................................................................................................."
+  },
+  {
+    "id": "a6f9b913-3416-468e-99b8-d744c58a411e",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "5\nContacting MaaS360 Technical Support ..................................................................................... 5\nTelephone .......................................................................................................................................... 5\nCase severity levels ............................................................................................................................ 6\nCase response times .........................................................................................................................."
+  },
+  {
+    "id": "4eaa1dd4-83c4-427e-ae13-fee90ea5f3d9",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "7\nCase status ............................................................................................................................................. 7\nEscalation management ......................................................................................................................... 8\nInternal escalation schedule ............................................................................................................ 8\nAppendix A: Technical Support contact information ................................................................10\n1"
+  },
+  {
+    "id": "a94fc67e-79ff-47fd-9d4e-864f4288c4cf",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "Welcome\nAs an IBM MaaS360 customer, you have access to a wide range of resources\ndesigned to help you if you experience issues with our products and services. We\nstrive to provide you with excellent support, and we want you to know what to\nexpect when you contact us. You deserve excellent service from the initial contact\nto the issue’s resolution. We measure our success by your satisfaction. Purpose of this document\nThe purpose of this document is to provide guidelines and reference materials that\nyou may need if you require IBM MaaS360 service and support."
+  },
+  {
+    "id": "1655ffd6-5b66-4117-8314-6da12ba01bce",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "We’ve produced\nthis guide with the following objectives in mind:\n• To introduce you to MaaS360 Technical Support\n• To provide information on the support currently services available from\nMaaS360, including definitions of programs, policies and procedures\n• To help you to effectively utilize MaaS360 Technical Support\nPlease review this guide carefully as it contains important information regarding the\nservice and support of your MaaS360 products. Thank you for choosing MaaS360! 2"
+  },
+  {
+    "id": "3e0479d0-0080-4a84-a6b9-9951e5c05f12",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 3,
+    "chunk_type": "text",
+    "text": "Roles and responsibilities\nThe chart below describes the roles and responsibilities when interacting with MaaS360."
+  },
+  {
+    "id": "9bea8b4f-ada3-4c84-90a0-d708fd3f7568",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 3,
+    "chunk_type": "text",
+    "text": "Role Responsibilities\nCustomer • Train users to the appropriate degree on\nMaaS360 products\n• Provide 1\nst\n-level end user support\n• Work with MaaS360 throughout the\nresolution of escalated cases\n• Communicate the business impact of\nescalations appropriately\n• Engage technical and management\nresources as needed\nMaaS360 Customer Engineer • Understand the customer’s environment,\nproject requirements, and business impact\n• Project management and implementation\nof new MaaS360 provided services\nMaaS360 Technical Support • Understand the business impact of the\ncustomer’s issue\n• Provide technical expertise\n• Troubleshoot and resolve the customer’s issues\n• Provide status updates to the customer\nthroughout the resolution process\nMaaS360 Account • Understand the customer’s environment,\nManagement project requirements, and business impact\n• Monitor customer cases\n• Provide proactive resources to prevent\npotential issues\n• Handle questions related to contracts and billing\nMaaS360 Support Manager • Ensure the highest degree of support “know-\nhow” in the Support organization\n• Ensure adherence to Support SLAs\n• Keep apprised of high-priority issues\n• Handle customer escalations as needed\n3"
+  },
+  {
+    "id": "23a32f82-9f7b-43c1-916c-3f6d9948a6ec",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "Getting started with MaaS360 Technical Support\nOverview\nMaaS360 provides 24 x 7 x 365 coverage on all products for all customers. We have several\nSupport Centers located around the world. Each center is staffed exclusively with MaaS360\nemployees and is responsible for covering the local business day. Native Japanese support will be\nprovided during Japan Business hours, Monday through Friday. IBM MaaS360 support is structured in a “NOC to NOC” model. End users experiencing issues must\nfirst call into their corporate Help Desk."
+  },
+  {
+    "id": "44e9bbcc-a6ed-4125-9056-936246e9bb27",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "End users experiencing issues must\nfirst call into their corporate Help Desk. If the corporate Help Desk is unable to resolve an issue it\ncan be escalated to MaaS360 Technical Support. At this point MaaS360 Technical Support will work\nwith the Help Desk and the user(s) to resolve all issues. Three contacts\nIf we have asked you for information to help us troubleshoot an issue but have not heard from you,\nwe will attempt to contact you on three non-consecutive business days before we close the case."
+  },
+  {
+    "id": "1f5c8b9e-2223-45cc-9623-c4301ee17b6a",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "If\nwe receive an out-of- office communication, we will document the timeframe in the case and will\nattempt to contact you again upon your return to the office. On the third contact, we will set a\ndate/time for case closure at least 24 hours after that contact. Pending client action\nReporting a problem\nBefore calling Customer Support\nIn order for our Technical Support team to understand and quickly resolve your\nsoftware support request, it is important that you take the following steps before\ncontacting us."
+  },
+  {
+    "id": "318affc5-a209-4271-9356-d1b8d9141e3c",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "You will need to gather information about the problem and have it\non hand when discussing the situation with the technical support specialist. Define the problem\nTo expedite the problem solving process, be sure that you can articulate the problem and the symptoms\nbefore contacting MaaS360 Technical Support. It is very important that you are as specific as possible in\nexplaining a problem or a question to our technical support specialists. Our specialists want to be sure\nthat they provide you with the precise solution for the problem scenario."
+  },
+  {
+    "id": "2ec1cd38-3a92-4b98-9694-3ddcd3d6686d",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "Therefore, the better they\nunderstand your specific scenario, the better they will be able to resolve it. 4"
+  },
+  {
+    "id": "081f8ff7-65f5-438e-9a26-67bbd6ca2ebd",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "Gather background information\nTo effectively and efficiently solve a problem, our technical support specialist needs\nto have all of the relevant information about the problem. Being able to answer the\nfollowing questions will help us in our efforts to resolve your problem:\n• Define your technical problem in specific terms, and provide the OS being used. • Is this affecting one device or multiple devices? Contacting MaaS360 Technical Support\nAs noted above, MaaS360 provides support for all products and services through its\n24x7 Technical Support Center."
+  },
+  {
+    "id": "ad1bb4a7-0af9-435e-ba45-2af356bf7d83",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "When calling or submitting a problem to MaaS360 Technical Support about a\nparticular service request, please have the following information ready:\n• Company name\n• Contact information\n• Preferred means of contact\n• Related device, operating system and system information\n• Detailed description of the issue\n• Username / Device Name\nTelephone\nTo contact MaaS360 Technical Support over the phone please use these numbers:\n• US – (800) 546-5750\n• United Kingdom – (800) 085-3140\n• France – (800) 944-304\n• India – (800) 440-7016\n• New Zealand – (050) 861-7047\n• Australia – (800) 713-826\n• International – (215) 664-1615\n• Native Japanese support will be provided during Japan’s business hours,\nMonday through Friday."
+  },
+  {
+    "id": "9b4a1529-651c-4611-b3d4-518889779d77",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "If all technicians are busy when a call arrives, the caller will be placed in queue\nfor the next available technician. 5"
+  },
+  {
+    "id": "e1d2e999-8f88-4c81-852b-fd379e82daa8",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "Case severity levels\nAlthough we strive to assist you with all issues in a timely manner, we use severity levels to separate\nmission critical issues from questions, allowing us to respond appropriately to each issue. The chart\nbelow defines the severity levels used within MaaS360 Technical Support. Severity Level Definition\nCritical • Problems or issues with the service that interrupt or\nprevent the entire customer population from performing\nregular business operations\n• Problems or issues caused by the service having a\ncatastrophic impact on regular business operations."
+  },
+  {
+    "id": "c377a788-e0ad-42e7-a775-492051901c15",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "High • Problems or issues with the service that interrupt or\nprevent a significant percentage of the customer\npopulation from performing regular business operations\n• Problems or issues caused by the service having a\nmajor impact on regular business operations\nMedium • Problems or issues with the service that interrupt or\nprevent a small percentage of the customer population\nfrom performing regular business operations\n• Problems or issues caused by the service having a\nsignificant impact on regular business operations\nLow • Problems or issues with the service that interrupt or prevent an\nindividual user from performing regular business operations\n• Problems or issues having a minor impact on regular\nbusiness operations\n• Information requests\n6"
+  },
+  {
+    "id": "2eb22cd7-a4eb-4b5b-880a-11e5facb6195",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "Case response times\nWhen you create a case with MaaS360 Technical Support, you can expect a return\ncontact and status updates within the targeted response times listed below based on\nthe severity levels defined above:\nSeverity Level Targeted Initial Response Time Targeted Status Updates\n1\nCritical 30 minutes < 2 hours\nHigh 1 hour < 4 hours\nMedium 2 hours < 8 hours\nLow 3 hours < 24 hours\nCase status\nA case can have one of the following statuses:\nStatus Type Explanation\nAssigned A case has been opened and assigned to a technical support specialist\nIn Progress Work has begun on the open case\nCustomer Update Awaiting information from the customer\nRequired\nResolved The solution has been provided."
+  },
+  {
+    "id": "39f8569f-2d99-4a7e-a67e-109a76dc5e71",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "The customer and MaaS360 agree to\nclose the case\nInitial response times given above apply only to issues called in to MaaS360 Technical\n1\nSupport. 7"
+  },
+  {
+    "id": "fd6179a5-7a9e-4045-afae-bd7b14728ce1",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "Escalation management\nAn escalation elevates the urgency level of a situation to minimize business impact. A case may be\nescalated to receive more resources and management attention. An escalation may be requested\nby the customer, or initiated by MaaS360. If you would like to escalate an issue or are dissatisfied\nwith the handling of your case, contact your Account Manager. Your Account Manager will request\nthe escalation and notify the Support Manager."
+  },
+  {
+    "id": "5a264f7a-cb4e-4097-be9a-55a95d11e935",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "Your Account Manager will request\nthe escalation and notify the Support Manager. Internal escalation schedule\nIf issues are not resolved in a timely manner, internal escalations and\nnotifications will occur according to the schedule below:\nSeverity\nFirst Point of Escalation Second Point of Escalation Third Point of Escalation\nLevel\nCritical If the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 4 hours: in 12 hours: resolved in 24 hours:\n• The Customer • The assignee is • The assignee is\nService Manager contacted for the contacted for\nis contacted by status the status\nemail\n• The Customer • The COO is\n• The Account Service Manager contacted by\nManager is is contacted by email\ncontacted email\n• Status updates\nby email\n• Status updates are provided to\n• Ownership of are provided to the customer,\nthe ticket is the customer and AM, CS\ntransferred to a CS Management Management\nL3 technician every 2 hours and COO every\n2 hours\n• Status updates are • Additional\nprovided to the escalation where\ncustomer and AM appropriate\nevery 2 hours\n8"
+  },
+  {
+    "id": "d834f31a-7fe3-485b-9e87-d95c1810caf2",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 9,
+    "chunk_type": "text",
+    "text": "Severity F irst Point of Escalation Second Point of Escalation Third Point of Escalation\nLevel\nHigh I f the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 12 hours: in 36 hours:\nresolved in 48 hours:\n• The assignee is • Ownership of the • The assignee\ncontacted for the\nticket is transferred is contacted\nstatus\nfor the status\nto a L3 technician\n• The Customer\n• The Account • The Customer\nService Manager\nManager is Service Director\nis contacted by\nemail contacted by email is contacted by\nemail\n• The Account • Status updates are\nManager is provided to the • Status updates\ncontacted by\ncustomer, CS are provided to\nemail\nManagement and the customer,\n• Status updates are\nAM every 4 hours AM, CS\nprovided to the\nManagement\n• Additional\ncustomer and CS\nevery 4 hours\nescalation where\nmanagement every\n2 hours appropriate\nMedium If the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 2 days: in 6 days:\nresolved in 15 days:\n• The assignee is • Ownership of the\n• The assignee is\ncontacted for the ticket is transferred\ncontacted for the\nstatus to the L3 technician\nstatus\n• The Account • The Customer\n• Status updates\nManager is Service Manager is\nare provided to\ncontacted by email contacted by email\nthe customer,\n• Status updates are • Status updates are AM and CS\nprovided to the\nprovided to the Management\ncustomer every 8\ncustomer and AM every 8 hours\nhours\nevery 8/24 hours\n• Additional\nescalation where\nappropriate\n9"
+  },
+  {
+    "id": "fd735c5d-e7fd-4507-b8f7-d67e75a79383",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "Appendix A: Technical Support contact information\n1. On-site Level 2 Technician US – (800)-546-\n5750 United Kingdom – (800) 085-3140\nFrance – (800) 944-304\nIndia – (800) 440-7016\nNew Zealand – (050) 861-7047\nAustralia – (800) 713-826\nInternational – (215) 664-1615\nNative Japanese support will be provided during Japan’s business hours,\nMonday through Friday. 2."
+  },
+  {
+    "id": "21784ba4-072f-46cd-ab87-5cb00325f2c3",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "2. On-Site Level 3 Technician\nCall the 800 number above and request a Level 3 Technician\nTeam Manager – Andrew\nClarke\nOffice: 215-664-1650\nMobile:215-896-4851\naclarke@us.ibm.com\nProgram Director,\nMaaS360 Support – Chris\nRhein\nOffice: 215-664-1626\nMobile: 216-206-9448\ncrhein@us.ibm.com\nProgram Director, Customer Platform Services –\nNorton Brainard\nOffice: 215-664-1781\nMobile: 215-421-9208\nnorton@us.ibm.com\n10"
+  },
+  {
+    "id": "fd455451-fed2-447f-ba6d-d369eab67ebd",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "table",
+    "text": "When you contact MaaS360 Technical Support for assistance, we will document the issue in a case |  |  |  | for\nyour organization. We will track each unique issue in a separate case, which has its own case |  |  | number | \nand title. We will log every contact (chat, phone calls) about the issue into that case. |  | We will close your |  | \ncase when you confirm your issue is resolved, or if you cannot address the issue | further. Case closure |  |  | \nmeans no further action is required from MaaS360 |  |  |  |"
+  },
+  {
+    "id": "fed53b7a-a542-42db-971d-e15fd6563f06",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "table",
+    "text": "If you inform us that you cannot currently address an issue further, we will assign the case a |  |  | \nstatus of Customer Update Required and wait for your next contact. After 48 hours, we will |  |  | \nsend you a notification asking for an update to the issue. You will receive another notification after 4 |  |  | \ndays | if we did not get a response to the notification sent after 48 hours. Finally, there will be a fina |  | \nnotification sent |  |  | after 6 days of no response from you and the ticket will be considered resolved after 7\ndays of |  |  |"
+  },
+  {
+    "id": "fba24f4a-7be3-478a-9cea-e6f9257856ec",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "table",
+    "text": "You can manage your support experience through the MaaS360 Product Support\nPage on the IBM Support Community. Here you can update a case, open a new case,\nchat with support and search old cases."
+  }
+]

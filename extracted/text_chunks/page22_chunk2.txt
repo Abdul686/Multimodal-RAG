@@ -1,0 +1,15 @@
+using our training dataset. A learning algorithm comes with a hypothesis space, the set
+of possible hypotheses it explores to model the unknown target function by formulating
+the ﬁnal hypothesis.
+• Classiﬁer: A classiﬁer is a special case of a hypothesis (nowadays, often learned by
+a machine learning algorithm). A classiﬁer is a hypothesis or discrete-valued function
+that is used to assign (categorical) class labels to particular data points. In an email
+classiﬁcation example, this classiﬁer could be a hypothesis for labeling emails as spam
+or non-spam.
+Yet, a hypothesis must not necessarily be synonymous to the term
+classiﬁer. In a diﬀerent application, our hypothesis could be a function for mapping
+study time and educational backgrounds of students to their future, continuous-valued,
+SAT scores – a continuous target variable, suited for regression analysis.
+• Hyperparameters: Hyperparameters are the tuning parameters of a machine learn-
+ing algorithm – for example, the regularization strength of an L2 penalty in the mean
+squared error cost function of linear regression, or a value for setting the maximum

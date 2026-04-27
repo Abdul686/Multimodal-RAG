@@ -1,0 +1,14 @@
+the box complex and unknown. Their approach is to
+ﬁnd a function f!x"—an algorithm that operates on
+x to predict the responses y. Their black box looks
+like this:
+y
+x
+unknown
+decision trees
+neural nets
+Model validation. Measured by predictive accuracy.
+Figure 13: Three screenshots from Breiman’s “Statistical Modeling: The Two Cultures” paper.
+(A) the two overall motivations or goals in analyzing data.
+(B) The so-called “data modeling
+culture.” The so-called “algorithmic modeling” culture.

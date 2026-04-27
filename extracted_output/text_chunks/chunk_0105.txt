@@ -1,0 +1,15 @@
+This is an outline that might change depending on how the course progresses. If we have
+to skip the deep learning part, that’s okay. There will be a whole course dedicated to deep
+learning oﬀered in future.
+Date
+Description
+Part I: Introduction
+Course Overview, Intro to ML
+Intro to Supervised Learning: KNN
+Part II: Computational Foundations
+Python, Matplotlib, Jupyter Notebooks
+NumPy, SciPy, Scikit-Learn
+Data Preprocessing
+Part III: Tree-Based Methods
+Decision Trees
+Ensemble Methods

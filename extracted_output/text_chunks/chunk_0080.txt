@@ -1,0 +1,7 @@
+the following bullet points attempt an overall categorization, there are many exceptions:
+• Engineers: Focus on developing systems with high predictive performance for real-
+world problem solving
+• Mathematicians, computer scientists, and statisticians: understanding properties of
+predictive models and modeling approaches
+• Neuroscientists: understanding and modeling how a brain and intelligence works
+Note that machine learning was originally inspired by neuroscience, when the ﬁrst attempt

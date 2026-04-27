@@ -1,0 +1,7 @@
+to an intelligence that equals humans in several tasks, i.e., multi-purpose AI. In contrast,
+narrow AI is more narrowly focused on solving a particular task that humans are traditionally
+good at (e.g., playing a game, or driving a car – I would not go so far and refer to “image
+classiﬁcation” as AI).
+In general, AI can be approached in many ways.
+One approach is to write a computer
+program that implements a set of rules devised by domain experts. Now, hand-crafting rules

@@ -1,0 +1,6 @@
+about techniques for selecting models within a “sweet spot” considering that this is a
+trade-oﬀ)
+• Bellman and the “curse of dimensionality.” Usually, having more data is con-
+sidered a good thing (i.e., more information). However, more data can be harmful to
+a model and make it more prone to overﬁtting (ﬁtting the training data too closely
+12Leo Breiman et al. “Statistical modeling: The two cultures (with comments and a rejoinder by the

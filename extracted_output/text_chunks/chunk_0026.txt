@@ -1,0 +1,16 @@
+lem solving, we need to deﬁne the overall objective ﬁrst and then choose the right tool for
+the task. Unfortunately, as a rule of thumb, simpler models are usually associated with
+lower accuracy. Hence, when we are choosing modeling approaches or learning algorithms,
+we have to think about whether the emphasis is on understanding a phenomenon or mak-
+ing accurate predictions. Then, the problem becomes how meaningful the insights into a
+modeling procedure are if the predictions are not accurate. (I.e., what is it good for if I
+understand the model if the model is wrong).
+In this context, a famous quote by our department’s founder:
+All models are wrong; some models are useful.
+— George Box (1919-2013), Professor of Statistics at UW-Madison
+10Warren S McCulloch and Walter Pitts. “A logical calculus of the ideas immanent in nervous activity”.
+In: The bulletin of mathematical biophysics 5.4 (1943), pp. 115–133.
+11Frank Rosenblatt.
+The perceptron, a perceiving and recognizing automaton Project Para.
+Cornell
+Aeronautical Laboratory, 1957.

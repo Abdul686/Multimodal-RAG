@@ -1,0 +1,6 @@
+We will cover techniques of what would ﬁt into the “data modeling culture” (Bayes optimal
+classiﬁers, Bayesian networks, naive Bayes, logistic regression, etc.) as well as “algorithmic
+approaches” (k-nearest neighbors, decision trees, support vector machines, etc.).
+Further, Breiman mentions three lessons learned in the statistical modeling and machine
+learning communities, which I summarized below:
+• Rashomon eﬀect; the the multiplicity of good models. Often we have mutliple good

@@ -1,0 +1,7 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 17
+and not generalizing well to new data that was not seen during training; ﬁtting noise).
+Note that the curse of dimensionality refers to an increasing number of feature vari-
+ables given a ﬁxed number of training examples. Some models have smart workarounds
+for dealing with large feature sets. E.g., Breiman’s random forest algorithm, which

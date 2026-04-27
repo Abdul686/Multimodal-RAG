@@ -1,0 +1,12 @@
+Evaluation
+Prediction
+Final Model
+Feature Extraction and Scaling
+Feature Selection
+Dimensionality Reduction
+Sampling
+Model Selection
+Cross-Validation
+Performance Metrics
+Hyperparameter Optimization
+Figure 9: More detailed ilustration of the supervised learning process.

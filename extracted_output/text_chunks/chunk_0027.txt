@@ -1,0 +1,48 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 16
+Figure 12: Evolved antenna (Source: https://en.wikipedia.org/wiki/Evolved antenna) via evolu-
+tionary algorithms; used on a 2006 NASA spacecraft.
+Back in 2001, Leo Breiman wrote an interesting, highly recommended article called “Sta-
+tistical Modeling: The Two Cultures”12 where he contrasted two diﬀerent approaches with
+respect the the two diﬀerent goals “information” and “prediction.” He referred to the two
+approaches as the “data modeling culture” and the “algorithmic modeling culture.”
+y
+x
+nature
+There are two goals in analyzing the data:
+Prediction. To be able to predict what the responses
+are going to be to future input variables;
+Information. To extract some information about
+how nature is associating the response variables
+to the input variables.
+The values of the parameters are estimated from
+the data and the model then used for information
+and/or prediction. Thus the black box is ﬁlled in like
+this:
+y 
+x
+linear regression
+ 
+logistic regression
+Cox model
+Model
+validation.
+Yes–no
+using
+goodness-of-ﬁt
+tests and residual examination.
+A
+B
+C
+The analysis in this culture considers the inside of
+the box complex and unknown. Their approach is to
+ﬁnd a function f!x"—an algorithm that operates on
+x to predict the responses y. Their black box looks
+like this:
+y
+x
+unknown
+decision trees
+neural nets
+Model validation. Measured by predictive accuracy.

@@ -1,0 +1,7 @@
+— George Box (1919-2013), Professor of Statistics at UW-Madison
+10Warren S McCulloch and Walter Pitts. “A logical calculus of the ideas immanent in nervous activity”.
+In: The bulletin of mathematical biophysics 5.4 (1943), pp. 115–133.
+11Frank Rosenblatt.
+The perceptron, a perceiving and recognizing automaton Project Para.
+Cornell
+Aeronautical Laboratory, 1957.

@@ -1,0 +1,4 @@
+depth of a decision tree. In contrast, model parameters are the parameters that a
+learning algorithm ﬁts to the training data – the parameters of the model itself. For
+example, the weight coeﬃcients (or slope) of a linear regression line and its bias (or
+y-axis intercept) term are model parameters.

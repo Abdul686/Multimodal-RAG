@@ -1,0 +1,21 @@
+we assume a certain functional form for f(x) = y. For example, linear regression can be
+considered as a parametric model with h(x) = w1x1 + ... + wmxm + b.
+Nonparametric
+models are more “ﬂexible” and do not have a pre-specﬁed number of parameters. In fact,
+the number of parameters grows typically with the size of the training set. For example,
+a decision tree would be an example of a nonparametric model, where each decision node
+(e.g., a binary “True/False” assertion) can be regarded as a parameter.
+Discriminative vs generative. Generative models (classically) describe methods that
+model the joint distribution P(X, Y ) = P(Y )P(X|Y ) = P(X)P(Y |X) for training pairs
+< x[i], y[i] > 7. Discriminative models are taking a more “direct” approach for modeling
+P(Y |X) directly. While generative models provide typically more insights and allow sam-
+pling from the joint distribution, discriminative models are typically easier to compute and
+produce more accurate predictions. Helpful for understanding discriminative models is the
+following analogy: discriminative modeling is like trying to extract information from text in
+a foreign language without learning that language.
+1.7.2
+Pedro Domingo’s 5 Tribes of Machine Learning
+Another useful way to think about diﬀerent machine learning algorithms is Pedro Domingons
+categorization of machine learning algorithms into ﬁve tribes, which he deﬁned in his book
+“The Master Algorithm”8.
+• Evolutionaries: e.g., genetic algorithms

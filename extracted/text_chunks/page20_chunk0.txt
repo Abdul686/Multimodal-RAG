@@ -1,0 +1,33 @@
+Or in short, machine learning (and deep learning) deﬁnitely helps to develop “AI,” however,
+AI doesn’t necessarily have to be developed using machine learning – although, machine
+learning makes “AI” much more convenient.
+Machine Learning
+AI
+Deep Learning
+a system that is
+“intelligent” through rules
+self-learning algorithms that
+learn models from “data”
+particular, multi-layered models
+that learn representations of data with
+multiple levels of abstraction
+Figure 14: Relationship between machine learning, deep learning, and artiﬁcial intelligence. Note
+that there is also overlap between Machine learning and data mining, data science, statistics, etc.
+(not shown).
+1.12
+Roadmap for this Course
+This is an outline that might change depending on how the course progresses. If we have
+to skip the deep learning part, that’s okay. There will be a whole course dedicated to deep
+learning oﬀered in future.
+Date
+Description
+Part I: Introduction
+Course Overview, Intro to ML
+Intro to Supervised Learning: KNN
+Part II: Computational Foundations
+Python, Matplotlib, Jupyter Notebooks
+NumPy, SciPy, Scikit-Learn
+Data Preprocessing
+Part III: Tree-Based Methods
+Decision Trees
+Ensemble Methods

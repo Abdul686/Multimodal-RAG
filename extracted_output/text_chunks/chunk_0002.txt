@@ -1,0 +1,23 @@
+1.10 On Black Boxes & Interpretability . . . . . . . . . . . . . . . . . . . . . . . .
+15
+1.11 The Relationship between Machine Learning and Other Fields
+. . . . . . . .
+17
+1.11.1 Machine Learning and Data Mining
+. . . . . . . . . . . . . . . . . . .
+17
+1.11.2 Machine Learning, AI, and Deep Learning . . . . . . . . . . . . . . . .
+17
+1.12 Roadmap for this Course
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18
+1.13 Software . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+1.14 Glossary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20
+1.15 Reading Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21
+1.16 Further Reading
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21
+2

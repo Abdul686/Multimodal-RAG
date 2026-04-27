@@ -1,0 +1,20 @@
+• Hypothesis: A hypothesis is a certain function that we believe (or hope) is similar
+to the true function, the target function that we want to model. In context of spam
+classiﬁcation, it would be a classiﬁcation rule we came up with that allows us to
+separate spam from non-spam emails.
+• Model: In the machine learning ﬁeld, the terms hypothesis and model are often used
+interchangeably. In other sciences, they can have diﬀerent meanings: A hypothesis
+could be the “educated guess” by the scientist, and the model would be the manifes-
+tation of this guess to test this hypothesis.
+• Learning algorithm: Again, our goal is to ﬁnd or approximate the target function,
+and the learning algorithm is a set of instructions that tries to model the target function
+using our training dataset. A learning algorithm comes with a hypothesis space, the set
+of possible hypotheses it explores to model the unknown target function by formulating
+the ﬁnal hypothesis.
+• Classiﬁer: A classiﬁer is a special case of a hypothesis (nowadays, often learned by
+a machine learning algorithm). A classiﬁer is a hypothesis or discrete-valued function
+that is used to assign (categorical) class labels to particular data points. In an email
+classiﬁcation example, this classiﬁer could be a hypothesis for labeling emails as spam
+or non-spam.
+Yet, a hypothesis must not necessarily be synonymous to the term
+classiﬁer. In a diﬀerent application, our hypothesis could be a function for mapping

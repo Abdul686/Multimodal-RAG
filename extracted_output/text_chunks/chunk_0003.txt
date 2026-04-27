@@ -1,0 +1,28 @@
+STAT 479: Machine Learning
+Lecture Notes
+Sebastian Raschka
+Department of Statistics
+University of Wisconsin–Madison
+http://stat.wisc.edu/∼sraschka/teaching/stat479-fs2018/
+Fall 2018
+1
+L01: What is Machine Learning? An Overview.
+1.1
+Machine Learning – The Big Picture
+One of the main motivations why we develop (computer) programs to automate various
+kinds of processes. Originally developed as a subﬁeld of Artiﬁcial Intelligence (AI), one of
+the goals behind machine learning was to replace the need for developing computer programs
+“manually.” Considering that programs are being developed to automate processes, we can
+think of machine learning as the process of “automating automation.”
+In other words,
+machine learning lets computers “create” programs (often, the intent for developing these
+programs is making predictions) themselves. In other words, machine learning is the process
+of turning data into programs.
+It is said that the term machine learning was ﬁrst coined by Arthur Lee Samuel, a pioneer in
+the AI ﬁeld, in 19591. One quote that almost every introductory machine learning resource
+cites is the following, which summarizes the concept behind machine learning nicely and
+concisely:
+Machine learning is the ﬁeld of study that gives computers the ability to learn
+without being explicitly programmed. 2 — Arthur L. Samuel, AI pioneer, 1959
+Now, before we introduce machine learning more formally, here is what some other people
+said about the ﬁeld:

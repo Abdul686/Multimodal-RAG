@@ -1,0 +1,7 @@
+• Training example: A row in the table representing the dataset. Synonymous to
+an observation, training record, training instance, training sample (in some contexts,
+sample refers to a collection of training examples).
+• Training: model ﬁtting, for parametric models similar to parameter estimation.
+• Feature, x: a column in the table representing the dataset. Synonymous to predictor,
+variable, input, attribute.
+• Target, y: Synonymous to outcome, output, response variable, dependent variable,

@@ -1,0 +1,7 @@
+for dealing with large feature sets. E.g., Breiman’s random forest algorithm, which
+partitions the feature space to ﬁt individual decision trees that are then later joined to
+a decistion tree ensemble (the particular algorithm is called random forest), but more
+on that in future lectures.
+Also note that there’s a “No Free Lunch” theorem for machine learning13, meaning that
+there’s no single best algorithm that works well across diﬀerent problem domains.
+1.11

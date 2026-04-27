@@ -1,0 +1,15 @@
+error function. In some contexts the loss for a single data point, whereas the cost
+function refers to the overall (average or summed) loss over the entire dataset.
+• Hypothesis: A hypothesis is a certain function that we believe (or hope) is similar
+to the true function, the target function that we want to model. In context of spam
+classiﬁcation, it would be a classiﬁcation rule we came up with that allows us to
+separate spam from non-spam emails.
+• Model: In the machine learning ﬁeld, the terms hypothesis and model are often used
+interchangeably. In other sciences, they can have diﬀerent meanings: A hypothesis
+could be the “educated guess” by the scientist, and the model would be the manifes-
+tation of this guess to test this hypothesis.
+• Learning algorithm: Again, our goal is to ﬁnd or approximate the target function,
+and the learning algorithm is a set of instructions that tries to model the target function
+using our training dataset. A learning algorithm comes with a hypothesis space, the set
+of possible hypotheses it explores to model the unknown target function by formulating
+the ﬁnal hypothesis.

@@ -1,0 +1,7 @@
+To extend this list slightly, these are the following 5 steps that we want to think about when
+approaching a machine learning application:
+1. Deﬁne the problem to be solved.
+2. Collect (labeled) data.
+3. Choose an algorithm class.
+4. Choose an optimization metric for learning the model.
+5. Choose a metric for evaluating the model.

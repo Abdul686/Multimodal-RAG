@@ -1,0 +1,14 @@
+1.7.2
+Pedro Domingo’s 5 Tribes of Machine Learning
+Another useful way to think about diﬀerent machine learning algorithms is Pedro Domingons
+categorization of machine learning algorithms into ﬁve tribes, which he deﬁned in his book
+“The Master Algorithm”8.
+• Evolutionaries: e.g., genetic algorithms
+• Eonnectionists: e.g., neural networks
+• Symbolists: e.g., logic
+• Bayesians: e.g., graphical models
+7However, in recent years, the term ”generative model” has also been used to describe models that learn
+an approximation of X and sample training examples x ∼X. Examples of such models are Generative
+Adversarial Networks and Variational Autoencoders; deep learning models that are not covered in this class.
+8Pedro Domingos. The master algorithm: How the quest for the ultimate learning machine will remake
+our world. Basic Books, 2015.

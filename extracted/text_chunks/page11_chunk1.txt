@@ -1,0 +1,41 @@
+Assume we are given a dataset with 4 features and 3 class labels, the class label (y ∈
+{Setosa, Versicolor, Virginica}). Also, assume all features are binary. Given 4 features with
+binary values (True, False), we have 24 = 16 diﬀerent feature combinations (see table below).
+Now, of the 16 rules, we have three classes to consider (Setosa, Versicolor, Virginica). Hence,
+we have 316 = 43, 046, 721 potential combinations of 16 rules that we can evaluate (this is
+the size hypothesis space, |H| = 43, 046, 721)!
+Table 1: Example of decision rules for the Iris ﬂower data dataset.
+sepal length <5
+cm
+sepal width <5
+cm
+petal length <5
+cm
+petal width <5
+cm
+Class
+Label
+True
+True
+True
+True
+Setosa
+True
+True
+True
+False
+Versicolor
+True
+True
+False
+True
+Setosa
+. . .
+. . .
+. . .
+. . .
+Now, imagine the features are not binary but real-valued. The hypothesis space will become
+so big that it would be impossible to evaluate it exhaustively.
+Hence, we use machine
+learning to reduce the search space within the hypothesis space. (A neural network with a
+single hidden layer, a ﬁnite number of neurons, and non-linear activation functions such as

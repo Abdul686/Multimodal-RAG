@@ -1,0 +1,8 @@
+Also, while the list above indicates a linear workﬂow, in practice, we often jump back to
+previous steps and e.g., collect more data, try out diﬀerent algorithms, and/or tune the
+“knobs” (i.e., “hyperparameters”) of learning algorithms.
+The following two subsections will provide a short overview of the optimization (training)
+and evaluation parts.
+1.8.1
+Training
+Training/ﬁtting a classiﬁcation or regression model typically involves the use of an optimiza-

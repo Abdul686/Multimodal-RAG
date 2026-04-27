@@ -1,0 +1,205 @@
+[
+  {
+    "id": "9b60950b-74d1-4be1-a6d4-7b2aaea58ea5",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "MaaS360 Technical Support Guide\nTable of Contents\nWelcome ...................................................................................................................................................... 2\nPurpose of this document ................................................................................................................. 2\nRoles and responsibilities ......................................................................................................................"
+  },
+  {
+    "id": "09294386-9209-427f-aaf9-c529803e59f4",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "3\nGetting started with MaaS360 Technical Support ....................................................................... 4\nOverview ................................................................................................................................................. 4\nThree contacts ...................................................................................................................................... 4\nPending client action .........................................................................................................................."
+  },
+  {
+    "id": "ce1c51af-052b-41f5-969f-97e6a1af9483",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "4\nReporting a problem ................................................................................................................................ 4\nBefore calling Customer Support .................................................................................................. 4\nDefine the problem ............................................................................................................................. 4\nGather background information ....................................................................................................."
+  },
+  {
+    "id": "a6f9b913-3416-468e-99b8-d744c58a411e",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "5\nContacting MaaS360 Technical Support ..................................................................................... 5\nTelephone .......................................................................................................................................... 5\nCase severity levels ............................................................................................................................ 6\nCase response times .........................................................................................................................."
+  },
+  {
+    "id": "4eaa1dd4-83c4-427e-ae13-fee90ea5f3d9",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 1,
+    "chunk_type": "text",
+    "text": "7\nCase status ............................................................................................................................................. 7\nEscalation management ......................................................................................................................... 8\nInternal escalation schedule ............................................................................................................ 8\nAppendix A: Technical Support contact information ................................................................10\n1"
+  },
+  {
+    "id": "a94fc67e-79ff-47fd-9d4e-864f4288c4cf",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "Welcome\nAs an IBM MaaS360 customer, you have access to a wide range of resources\ndesigned to help you if you experience issues with our products and services. We\nstrive to provide you with excellent support, and we want you to know what to\nexpect when you contact us. You deserve excellent service from the initial contact\nto the issue’s resolution. We measure our success by your satisfaction. Purpose of this document\nThe purpose of this document is to provide guidelines and reference materials that\nyou may need if you require IBM MaaS360 service and support."
+  },
+  {
+    "id": "1655ffd6-5b66-4117-8314-6da12ba01bce",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 2,
+    "chunk_type": "text",
+    "text": "We’ve produced\nthis guide with the following objectives in mind:\n• To introduce you to MaaS360 Technical Support\n• To provide information on the support currently services available from\nMaaS360, including definitions of programs, policies and procedures\n• To help you to effectively utilize MaaS360 Technical Support\nPlease review this guide carefully as it contains important information regarding the\nservice and support of your MaaS360 products. Thank you for choosing MaaS360! 2"
+  },
+  {
+    "id": "3e0479d0-0080-4a84-a6b9-9951e5c05f12",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 3,
+    "chunk_type": "text",
+    "text": "Roles and responsibilities\nThe chart below describes the roles and responsibilities when interacting with MaaS360."
+  },
+  {
+    "id": "9bea8b4f-ada3-4c84-90a0-d708fd3f7568",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 3,
+    "chunk_type": "text",
+    "text": "Role Responsibilities\nCustomer • Train users to the appropriate degree on\nMaaS360 products\n• Provide 1\nst\n-level end user support\n• Work with MaaS360 throughout the\nresolution of escalated cases\n• Communicate the business impact of\nescalations appropriately\n• Engage technical and management\nresources as needed\nMaaS360 Customer Engineer • Understand the customer’s environment,\nproject requirements, and business impact\n• Project management and implementation\nof new MaaS360 provided services\nMaaS360 Technical Support • Understand the business impact of the\ncustomer’s issue\n• Provide technical expertise\n• Troubleshoot and resolve the customer’s issues\n• Provide status updates to the customer\nthroughout the resolution process\nMaaS360 Account • Understand the customer’s environment,\nManagement project requirements, and business impact\n• Monitor customer cases\n• Provide proactive resources to prevent\npotential issues\n• Handle questions related to contracts and billing\nMaaS360 Support Manager • Ensure the highest degree of support “know-\nhow” in the Support organization\n• Ensure adherence to Support SLAs\n• Keep apprised of high-priority issues\n• Handle customer escalations as needed\n3"
+  },
+  {
+    "id": "23a32f82-9f7b-43c1-916c-3f6d9948a6ec",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "Getting started with MaaS360 Technical Support\nOverview\nMaaS360 provides 24 x 7 x 365 coverage on all products for all customers. We have several\nSupport Centers located around the world. Each center is staffed exclusively with MaaS360\nemployees and is responsible for covering the local business day. Native Japanese support will be\nprovided during Japan Business hours, Monday through Friday. IBM MaaS360 support is structured in a “NOC to NOC” model. End users experiencing issues must\nfirst call into their corporate Help Desk."
+  },
+  {
+    "id": "44e9bbcc-a6ed-4125-9056-936246e9bb27",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "End users experiencing issues must\nfirst call into their corporate Help Desk. If the corporate Help Desk is unable to resolve an issue it\ncan be escalated to MaaS360 Technical Support. At this point MaaS360 Technical Support will work\nwith the Help Desk and the user(s) to resolve all issues. Three contacts\nIf we have asked you for information to help us troubleshoot an issue but have not heard from you,\nwe will attempt to contact you on three non-consecutive business days before we close the case."
+  },
+  {
+    "id": "1f5c8b9e-2223-45cc-9623-c4301ee17b6a",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "If\nwe receive an out-of- office communication, we will document the timeframe in the case and will\nattempt to contact you again upon your return to the office. On the third contact, we will set a\ndate/time for case closure at least 24 hours after that contact. Pending client action\nReporting a problem\nBefore calling Customer Support\nIn order for our Technical Support team to understand and quickly resolve your\nsoftware support request, it is important that you take the following steps before\ncontacting us."
+  },
+  {
+    "id": "318affc5-a209-4271-9356-d1b8d9141e3c",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "You will need to gather information about the problem and have it\non hand when discussing the situation with the technical support specialist. Define the problem\nTo expedite the problem solving process, be sure that you can articulate the problem and the symptoms\nbefore contacting MaaS360 Technical Support. It is very important that you are as specific as possible in\nexplaining a problem or a question to our technical support specialists. Our specialists want to be sure\nthat they provide you with the precise solution for the problem scenario."
+  },
+  {
+    "id": "2ec1cd38-3a92-4b98-9694-3ddcd3d6686d",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "text",
+    "text": "Therefore, the better they\nunderstand your specific scenario, the better they will be able to resolve it. 4"
+  },
+  {
+    "id": "081f8ff7-65f5-438e-9a26-67bbd6ca2ebd",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "Gather background information\nTo effectively and efficiently solve a problem, our technical support specialist needs\nto have all of the relevant information about the problem. Being able to answer the\nfollowing questions will help us in our efforts to resolve your problem:\n• Define your technical problem in specific terms, and provide the OS being used. • Is this affecting one device or multiple devices? Contacting MaaS360 Technical Support\nAs noted above, MaaS360 provides support for all products and services through its\n24x7 Technical Support Center."
+  },
+  {
+    "id": "ad1bb4a7-0af9-435e-ba45-2af356bf7d83",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "When calling or submitting a problem to MaaS360 Technical Support about a\nparticular service request, please have the following information ready:\n• Company name\n• Contact information\n• Preferred means of contact\n• Related device, operating system and system information\n• Detailed description of the issue\n• Username / Device Name\nTelephone\nTo contact MaaS360 Technical Support over the phone please use these numbers:\n• US – (800) 546-5750\n• United Kingdom – (800) 085-3140\n• France – (800) 944-304\n• India – (800) 440-7016\n• New Zealand – (050) 861-7047\n• Australia – (800) 713-826\n• International – (215) 664-1615\n• Native Japanese support will be provided during Japan’s business hours,\nMonday through Friday."
+  },
+  {
+    "id": "9b4a1529-651c-4611-b3d4-518889779d77",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "text",
+    "text": "If all technicians are busy when a call arrives, the caller will be placed in queue\nfor the next available technician. 5"
+  },
+  {
+    "id": "e1d2e999-8f88-4c81-852b-fd379e82daa8",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "Case severity levels\nAlthough we strive to assist you with all issues in a timely manner, we use severity levels to separate\nmission critical issues from questions, allowing us to respond appropriately to each issue. The chart\nbelow defines the severity levels used within MaaS360 Technical Support. Severity Level Definition\nCritical • Problems or issues with the service that interrupt or\nprevent the entire customer population from performing\nregular business operations\n• Problems or issues caused by the service having a\ncatastrophic impact on regular business operations."
+  },
+  {
+    "id": "c377a788-e0ad-42e7-a775-492051901c15",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 6,
+    "chunk_type": "text",
+    "text": "High • Problems or issues with the service that interrupt or\nprevent a significant percentage of the customer\npopulation from performing regular business operations\n• Problems or issues caused by the service having a\nmajor impact on regular business operations\nMedium • Problems or issues with the service that interrupt or\nprevent a small percentage of the customer population\nfrom performing regular business operations\n• Problems or issues caused by the service having a\nsignificant impact on regular business operations\nLow • Problems or issues with the service that interrupt or prevent an\nindividual user from performing regular business operations\n• Problems or issues having a minor impact on regular\nbusiness operations\n• Information requests\n6"
+  },
+  {
+    "id": "2eb22cd7-a4eb-4b5b-880a-11e5facb6195",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "Case response times\nWhen you create a case with MaaS360 Technical Support, you can expect a return\ncontact and status updates within the targeted response times listed below based on\nthe severity levels defined above:\nSeverity Level Targeted Initial Response Time Targeted Status Updates\n1\nCritical 30 minutes < 2 hours\nHigh 1 hour < 4 hours\nMedium 2 hours < 8 hours\nLow 3 hours < 24 hours\nCase status\nA case can have one of the following statuses:\nStatus Type Explanation\nAssigned A case has been opened and assigned to a technical support specialist\nIn Progress Work has begun on the open case\nCustomer Update Awaiting information from the customer\nRequired\nResolved The solution has been provided."
+  },
+  {
+    "id": "39f8569f-2d99-4a7e-a67e-109a76dc5e71",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 7,
+    "chunk_type": "text",
+    "text": "The customer and MaaS360 agree to\nclose the case\nInitial response times given above apply only to issues called in to MaaS360 Technical\n1\nSupport. 7"
+  },
+  {
+    "id": "fd6179a5-7a9e-4045-afae-bd7b14728ce1",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "Escalation management\nAn escalation elevates the urgency level of a situation to minimize business impact. A case may be\nescalated to receive more resources and management attention. An escalation may be requested\nby the customer, or initiated by MaaS360. If you would like to escalate an issue or are dissatisfied\nwith the handling of your case, contact your Account Manager. Your Account Manager will request\nthe escalation and notify the Support Manager."
+  },
+  {
+    "id": "5a264f7a-cb4e-4097-be9a-55a95d11e935",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 8,
+    "chunk_type": "text",
+    "text": "Your Account Manager will request\nthe escalation and notify the Support Manager. Internal escalation schedule\nIf issues are not resolved in a timely manner, internal escalations and\nnotifications will occur according to the schedule below:\nSeverity\nFirst Point of Escalation Second Point of Escalation Third Point of Escalation\nLevel\nCritical If the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 4 hours: in 12 hours: resolved in 24 hours:\n• The Customer • The assignee is • The assignee is\nService Manager contacted for the contacted for\nis contacted by status the status\nemail\n• The Customer • The COO is\n• The Account Service Manager contacted by\nManager is is contacted by email\ncontacted email\n• Status updates\nby email\n• Status updates are provided to\n• Ownership of are provided to the customer,\nthe ticket is the customer and AM, CS\ntransferred to a CS Management Management\nL3 technician every 2 hours and COO every\n2 hours\n• Status updates are • Additional\nprovided to the escalation where\ncustomer and AM appropriate\nevery 2 hours\n8"
+  },
+  {
+    "id": "d834f31a-7fe3-485b-9e87-d95c1810caf2",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 9,
+    "chunk_type": "text",
+    "text": "Severity F irst Point of Escalation Second Point of Escalation Third Point of Escalation\nLevel\nHigh I f the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 12 hours: in 36 hours:\nresolved in 48 hours:\n• The assignee is • Ownership of the • The assignee\ncontacted for the\nticket is transferred is contacted\nstatus\nfor the status\nto a L3 technician\n• The Customer\n• The Account • The Customer\nService Manager\nManager is Service Director\nis contacted by\nemail contacted by email is contacted by\nemail\n• The Account • Status updates are\nManager is provided to the • Status updates\ncontacted by\ncustomer, CS are provided to\nemail\nManagement and the customer,\n• Status updates are\nAM every 4 hours AM, CS\nprovided to the\nManagement\n• Additional\ncustomer and CS\nevery 4 hours\nescalation where\nmanagement every\n2 hours appropriate\nMedium If the ticket is not resolved If the ticket is not resolved If the ticket is not\nin 2 days: in 6 days:\nresolved in 15 days:\n• The assignee is • Ownership of the\n• The assignee is\ncontacted for the ticket is transferred\ncontacted for the\nstatus to the L3 technician\nstatus\n• The Account • The Customer\n• Status updates\nManager is Service Manager is\nare provided to\ncontacted by email contacted by email\nthe customer,\n• Status updates are • Status updates are AM and CS\nprovided to the\nprovided to the Management\ncustomer every 8\ncustomer and AM every 8 hours\nhours\nevery 8/24 hours\n• Additional\nescalation where\nappropriate\n9"
+  },
+  {
+    "id": "fd735c5d-e7fd-4507-b8f7-d67e75a79383",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "Appendix A: Technical Support contact information\n1. On-site Level 2 Technician US – (800)-546-\n5750 United Kingdom – (800) 085-3140\nFrance – (800) 944-304\nIndia – (800) 440-7016\nNew Zealand – (050) 861-7047\nAustralia – (800) 713-826\nInternational – (215) 664-1615\nNative Japanese support will be provided during Japan’s business hours,\nMonday through Friday. 2."
+  },
+  {
+    "id": "21784ba4-072f-46cd-ab87-5cb00325f2c3",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 10,
+    "chunk_type": "text",
+    "text": "2. On-Site Level 3 Technician\nCall the 800 number above and request a Level 3 Technician\nTeam Manager – Andrew\nClarke\nOffice: 215-664-1650\nMobile:215-896-4851\naclarke@us.ibm.com\nProgram Director,\nMaaS360 Support – Chris\nRhein\nOffice: 215-664-1626\nMobile: 216-206-9448\ncrhein@us.ibm.com\nProgram Director, Customer Platform Services –\nNorton Brainard\nOffice: 215-664-1781\nMobile: 215-421-9208\nnorton@us.ibm.com\n10"
+  },
+  {
+    "id": "fd455451-fed2-447f-ba6d-d369eab67ebd",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "table",
+    "text": "When you contact MaaS360 Technical Support for assistance, we will document the issue in a case |  |  |  | for\nyour organization. We will track each unique issue in a separate case, which has its own case |  |  | number | \nand title. We will log every contact (chat, phone calls) about the issue into that case. |  | We will close your |  | \ncase when you confirm your issue is resolved, or if you cannot address the issue | further. Case closure |  |  | \nmeans no further action is required from MaaS360 |  |  |  |"
+  },
+  {
+    "id": "fed53b7a-a542-42db-971d-e15fd6563f06",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 4,
+    "chunk_type": "table",
+    "text": "If you inform us that you cannot currently address an issue further, we will assign the case a |  |  | \nstatus of Customer Update Required and wait for your next contact. After 48 hours, we will |  |  | \nsend you a notification asking for an update to the issue. You will receive another notification after 4 |  |  | \ndays | if we did not get a response to the notification sent after 48 hours. Finally, there will be a fina |  | \nnotification sent |  |  | after 6 days of no response from you and the ticket will be considered resolved after 7\ndays of |  |  |"
+  },
+  {
+    "id": "fba24f4a-7be3-478a-9cea-e6f9257856ec",
+    "source_pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "page": 5,
+    "chunk_type": "table",
+    "text": "You can manage your support experience through the MaaS360 Product Support\nPage on the IBM Support Community. Here you can update a case, open a new case,\nchat with support and search old cases."
+  }
+]

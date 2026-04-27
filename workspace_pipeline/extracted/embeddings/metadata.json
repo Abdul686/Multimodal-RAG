@@ -1,0 +1,262 @@
+[
+    {
+        "id": "c75028fd-ea97-493d-8949-f14a83b127e2",
+        "page": 1,
+        "text": " \n \n \n \n \n \nMaaS360 Technical Support Guide \n \nTable of Contents \n \n \nWelcome ...................................................................................................................................................... 2 \n \nPurpose of this document ................................................................................................................. 2 \n \nRoles and responsibilities ..............................................................................................."
+    },
+    {
+        "id": "77ffb718-eb01-4b9f-a83b-8a88eb9a4c90",
+        "page": 1,
+        "text": "......................................................................... 3 \n \nGetting started with MaaS360 Technical Support ....................................................................... 4 \n \nOverview ................................................................................................................................................. 4 \n \nThree contacts .........................................................................................................................."
+    },
+    {
+        "id": "d7ee51d3-b792-4271-b6d2-02e54d4d51e4",
+        "page": 1,
+        "text": ".............................................................. 4 \n \nPending client action .......................................................................................................................... 4 \n \nReporting a problem ................................................................................................................................ 4 \n \nBefore calling Customer Support ................................................................................................"
+    },
+    {
+        "id": "7f04e0d8-011b-4bd0-a3f8-509b5736faec",
+        "page": 1,
+        "text": ".................................................... 4 \n \nDefine the problem ............................................................................................................................. 4 \n \nGather background information ..................................................................................................... 5 \n \nContacting MaaS360 Technical Support ..................................................................................... 5 \n \nTelephone ................."
+    },
+    {
+        "id": "25e24946-eb38-454a-a1ff-b8fb5c0d204a",
+        "page": 1,
+        "text": "................. 5 \n \nTelephone .......................................................................................................................................... 5 \n \nCase severity levels ............................................................................................................................ 6 \n \nCase response times .......................................................................................................................... 7 \n \nCase status ............"
+    },
+    {
+        "id": "c93bfa16-eab0-4738-903c-04fcb598d120",
+        "page": 1,
+        "text": ".................... 7 \n \nCase status ............................................................................................................................................. 7 \n \nEscalation management ......................................................................................................................... 8 \n \nInternal escalation schedule ............................................................................................................ 8 \n \nAppendix A: Technical S"
+    },
+    {
+        "id": "9044b23f-1c88-4f4c-9340-81d16e530870",
+        "page": 1,
+        "text": "..................... 8 \n \nAppendix A: Technical Support contact information ................................................................10 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n1 \n\n"
+    },
+    {
+        "id": "745dbee7-20c0-429a-86f9-903022bd6767",
+        "page": 2,
+        "text": "Welcome \n \nAs an IBM MaaS360 customer, you have access to a wide range of resources \ndesigned to help you if you experience issues with our products and services. We \nstrive to provide you with excellent support, and we want you to know what to \nexpect when you contact us. You deserve excellent service from the initial contact \nto the issue\u2019s resolution. We measure our success by your satisfaction. \n \nPurpose of this document \n \nThe purpose of this document is to provide guidelines and reference"
+    },
+    {
+        "id": "eeecba60-f820-44a3-9c21-84347f60e9ef",
+        "page": 2,
+        "text": "is document is to provide guidelines and reference materials that \nyou may need if you require IBM MaaS360 service and support. We\u2019ve produced \nthis guide with the following objectives in mind: \n \n\u2022 \nTo introduce you to MaaS360 Technical Support \n \n\u2022 \nTo provide information on the support currently services available from \nMaaS360, including definitions of programs, policies and procedures \n \n\u2022 \nTo help you to effectively utilize MaaS360 Technical Support \n \nPlease review this guide carefully as"
+    },
+    {
+        "id": "af2a1a16-0ab3-49c2-b720-c8d4555ac8a0",
+        "page": 2,
+        "text": "l Support \n \nPlease review this guide carefully as it contains important information regarding the \nservice and support of your MaaS360 products. Thank you for choosing MaaS360! \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2 \n\n"
+    },
+    {
+        "id": "2699b650-1f2d-4bc0-812c-759bca021754",
+        "page": 3,
+        "text": "Roles and responsibilities \n \nThe chart below describes the roles and responsibilities when interacting with MaaS360. \n  \nRole \n Responsibilities \n  \nCustomer \n \n \n \n \n \n \n \n \n \n \n \n \n \nMaaS360 Customer Engineer \n \n \n \n \n \nMaaS360 Technical Support \n \n \n \n \n \n \n \n \n \nMaaS360 Account \n \nManagement \n \n \n \n \n \n \n \nMaaS360 Support Manager \n  \n\u2022 \nTrain users to the appropriate degree on \nMaaS360 products \n \n\u2022 \nProvide 1st-level end user support \n \n\u2022 \nWork with MaaS360 throughout the \nresolution of es"
+    },
+    {
+        "id": "64d33508-53d8-4cad-a906-509c300d1680",
+        "page": 3,
+        "text": "Work with MaaS360 throughout the \nresolution of escalated cases \n \n\u2022 \nCommunicate the business impact of \nescalations appropriately \n \n\u2022 \nEngage technical and management \nresources as needed \n \n\u2022 \nUnderstand the customer\u2019s environment, \nproject requirements, and business impact \n \n\u2022 \nProject management and implementation \nof new MaaS360 provided services \n \n\u2022 \nUnderstand the business impact of the \ncustomer\u2019s issue \n \n\u2022 \nProvide technical expertise \n \n\u2022 \nTroubleshoot and resolve the customer\u2019s i"
+    },
+    {
+        "id": "8c9b3b48-4d93-4698-ad38-e83c1f0fca6f",
+        "page": 3,
+        "text": "se \n \n\u2022 \nTroubleshoot and resolve the customer\u2019s issues \n \n\u2022 \nProvide status updates to the customer \nthroughout the resolution process \n \n\u2022 \nUnderstand the customer\u2019s environment, \nproject requirements, and business impact \n \n\u2022 \nMonitor customer cases \n \n\u2022 \nProvide proactive resources to prevent \npotential issues \n \n\u2022 \nHandle questions related to contracts and billing \n \n\u2022 \nEnsure the highest degree of support \u201cknow-\nhow\u201d in the Support organization \n \n\u2022 \nEnsure adherence to Support SLAs \n \n\u2022 \n"
+    },
+    {
+        "id": "b9d7e4a2-2eed-4c69-b3a8-38a025bb817a",
+        "page": 3,
+        "text": "tion \n \n\u2022 \nEnsure adherence to Support SLAs \n \n\u2022 \nKeep apprised of high-priority issues \n \n\u2022 \nHandle customer escalations as needed \n \n \n \n \n \n \n \n \n3 \n\n"
+    },
+    {
+        "id": "d98e488a-4866-41c0-944f-aabcdde967ed",
+        "page": 4,
+        "text": "Getting started with MaaS360 Technical Support \n \nOverview \n \nMaaS360 provides 24 x 7 x 365 coverage on all products for all customers. We have several \nSupport Centers located around the world. Each center is staffed exclusively with MaaS360 \nemployees and is responsible for covering the local business day. Native Japanese support will be \nprovided during Japan Business hours, Monday through Friday. \n \nIBM MaaS360 support is structured in a \u201cNOC to NOC\u201d model. End users experiencing issues must"
+    },
+    {
+        "id": "708db1e2-ddab-4f51-91b7-012f7a924c42",
+        "page": 4,
+        "text": " to NOC\u201d model. End users experiencing issues must \nfirst call into their corporate Help Desk. If the corporate Help Desk is unable to resolve an issue it \ncan be escalated to MaaS360 Technical Support. At this point MaaS360 Technical Support will work \nwith the Help Desk and the user(s) to resolve all issues. \n \nWhen you contact MaaS360 Technical Support for assistance, we will document the issue in a case for \nyour organization. We will track each unique issue in a separate case, which has its"
+    },
+    {
+        "id": "20241f28-9ee9-4e70-8313-40020bec29bb",
+        "page": 4,
+        "text": "ach unique issue in a separate case, which has its own case number \nand title. We will log every contact (chat, phone calls) about the issue into that case. We will close your \ncase when you confirm your issue is resolved, or if you cannot address the issue further. Case closure \nmeans no further action is required from MaaS360 \n \nThree contacts \n \nIf we have asked you for information to help us troubleshoot an issue but have not heard from you, \nwe will attempt to contact you on three non-conse"
+    },
+    {
+        "id": "6810f5ca-26a7-42a1-b926-b0600b4edc6d",
+        "page": 4,
+        "text": "\nwe will attempt to contact you on three non-consecutive business days before we close the case. If \nwe receive an out-of- office communication, we will document the timeframe in the case and will \nattempt to contact you again upon your return to the office. On the third contact, we will set a \ndate/time for case closure at least 24 hours after that contact. \n \nPending client action \n \nIf you inform us that you cannot currently address an issue further, we will assign the case a \nstatus of Custo"
+    },
+    {
+        "id": "0fae8ab8-b36f-48c2-beed-2952a08147e4",
+        "page": 4,
+        "text": "urther, we will assign the case a \nstatus of Customer Update Required and wait for your next contact. After 48 hours, we will \nsend you a notification asking for an update to the issue. You will receive another notification after 4 \ndays if we did not get a response to the notification sent after 48 hours. Finally, there will be a final \nnotification sent after 6 days of no response from you and the ticket will be considered resolved after 7 \ndays of no response after we have asked for more info"
+    },
+    {
+        "id": "a37ce79f-770d-43f7-a4d3-ec31ef0e7f10",
+        "page": 4,
+        "text": "s of no response after we have asked for more information. \n \n \nReporting a problem \n \nBefore calling Customer Support \n \nIn order for our Technical Support team to understand and quickly resolve your \nsoftware support request, it is important that you take the following steps before \ncontacting us. You will need to gather information about the problem and have it \non hand when discussing the situation with the technical support specialist. \n \nDefine the problem \n \nTo expedite the problem solvin"
+    },
+    {
+        "id": "39452cb0-6dd0-47ff-939b-a68b89b141c1",
+        "page": 4,
+        "text": "fine the problem \n \nTo expedite the problem solving process, be sure that you can articulate the problem and the symptoms \nbefore contacting MaaS360 Technical Support. It is very important that you are as specific as possible in \nexplaining a problem or a question to our technical support specialists. Our specialists want to be sure \nthat they provide you with the precise solution for the problem scenario. Therefore, the better they \nunderstand your specific scenario, the better they will be abl"
+    },
+    {
+        "id": "d4313ba3-cca8-46dc-9904-a46b839761d8",
+        "page": 4,
+        "text": "our specific scenario, the better they will be able to resolve it. \n \n \n \n4 \n\n                                         with the Help Desk and the user(s) to resolve all issues.                   Col1                Col2    Col3 Col4 Col5\n0  When you contact MaaS360 Technical Support for assistance, we will document the issue in a case                    NaN                 NaN     NaN  for     \n1    your organization. We will track each unique issue in a separate case, which has its own case    "
+    },
+    {
+        "id": "ba931625-da55-4448-83dd-595149a78e2f",
+        "page": 4,
+        "text": "sue in a separate case, which has its own case                    NaN                 NaN  number  NaN  NaN\n2         and title. We will log every contact (chat, phone calls) about the issue into that case.                    NaN  We will close your     NaN  NaN  NaN\n3                 case when you confirm your issue is resolved, or if you cannot address the issue  further. Case closure                 NaN     NaN  NaN  NaN\n4                                                 means no further actio"
+    },
+    {
+        "id": "440062b2-abe6-4ffb-aa9a-3c68a69e4ba8",
+        "page": 4,
+        "text": "                            means no further action is required from MaaS360                    NaN                 NaN     NaN  NaN  NaN                                                                                      Pending client action                                                                                                 Col1 Col2                                                   Col3 Col4                                                                                     Col5 "
+    },
+    {
+        "id": "113b31e6-132b-44d5-a4fd-041e50d05f9a",
+        "page": 4,
+        "text": "                                             Col5 Col6\n0            If you inform us that you cannot currently address an issue further, we will assign the case a                                                                                                  NaN  NaN                                                    NaN  NaN                                                                                      NaN  NaN\n1                status of Customer Update Required and wait for your next co"
+    },
+    {
+        "id": "c677f5fa-95b8-476a-8477-b6351e72a2fa",
+        "page": 4,
+        "text": "Customer Update Required and wait for your next contact. After 48 hours, we will                                                                                                  NaN  NaN                                                    NaN  NaN                                                                                      NaN  NaN\n2  send you a notification asking for an update to the issue. You will receive another notification after 4                                                    "
+    },
+    {
+        "id": "8d24fce8-772d-4076-b1a5-ed177cebb4f6",
+        "page": 4,
+        "text": "                                                                                                NaN  NaN                                                    NaN  NaN                                                                                      NaN  NaN\n3                                                                                                      days  if we did not get a response to the notification sent after 48 hours. Finally, there will be a fina  NaN                            "
+    },
+    {
+        "id": "75413667-a14a-4dd3-ba29-8d6a7b2f945e",
+        "page": 4,
+        "text": "re will be a fina  NaN                                                    NaN  NaN                                                                                      NaN  NaN\n4                                                                                         notification sent                                                                                                  NaN  NaN                                                    NaN       after 6 days of no response from you and the tic"
+    },
+    {
+        "id": "a56efe5a-b78a-4965-b576-fc5c86f0650d",
+        "page": 4,
+        "text": "  after 6 days of no response from you and the ticket will be considered resolved after 7  NaN\n5                                                                                                   days of                                                                                                  NaN       no response after we have asked for more information.  NaN                                                                                      NaN     "
+    },
+    {
+        "id": "8fa2a0f5-7218-49e6-ac7a-48c025dff184",
+        "page": 4,
+        "text": "    NaN     "
+    },
+    {
+        "id": "81155d79-224c-4e87-90cf-e8c916d0472b",
+        "page": 5,
+        "text": "Gather background information \n \nTo effectively and efficiently solve a problem, our technical support specialist needs \nto have all of the relevant information about the problem. Being able to answer the \nfollowing questions will help us in our efforts to resolve your problem: \n \n\u2022 \nDefine your technical problem in specific terms, and provide the OS being used. \n \n\u2022 \nIs this affecting one device or multiple devices? \n \nContacting MaaS360 Technical Support \n \nAs noted above, MaaS360 provides sup"
+    },
+    {
+        "id": "0cb3b57c-e6eb-492f-9123-936a8023c56d",
+        "page": 5,
+        "text": "al Support \n \nAs noted above, MaaS360 provides support for all products and services through its \n24x7 Technical Support Center. \n \nWhen calling or submitting a problem to MaaS360 Technical Support about a \nparticular service request, please have the following information ready: \n \n\u2022 \nCompany name \n \n\u2022 \nContact information \n \n\u2022 \nPreferred means of contact \n \n\u2022 \nRelated device, operating system and system information \n \n\u2022 \nDetailed description of the issue \n \n\u2022 \nUsername / Device Name \n \nYou can "
+    },
+    {
+        "id": "9501efbe-c2f1-48b3-b51c-6a5f9b539105",
+        "page": 5,
+        "text": "the issue \n \n\u2022 \nUsername / Device Name \n \nYou can manage your support experience through the MaaS360 Product Support \nPage  on the IBM Support Community. Here you can update a case, open a new case, \nchat with support and search old cases. \n \n \nTelephone \n \nTo contact MaaS360 Technical Support over the phone please use these numbers: \n \n\u2022 \nUS \u2013 (800) 546-5750 \n \n\u2022 \nUnited Kingdom \u2013 (800) 085-3140 \n \n\u2022 \nFrance \u2013 (800) 944-304 \n \n\u2022 \nIndia \u2013 (800) 440-7016 \n \n\u2022 \nNew Zealand \u2013 (050) 861-7047 \n \n\u2022 \nA"
+    },
+    {
+        "id": "eec894b1-f38c-419a-ba3e-66ee0f8a8504",
+        "page": 5,
+        "text": "40-7016 \n \n\u2022 \nNew Zealand \u2013 (050) 861-7047 \n \n\u2022 \nAustralia \u2013 (800) 713-826 \n \n\u2022 \nInternational \u2013 (215) 664-1615 \n \n\u2022 \nNative Japanese support will be provided during Japan\u2019s business hours, \nMonday through Friday. \n \nIf all technicians are busy when a call arrives, the caller will be placed in queue \nfor the next available technician. \n \n \n5 \n\n                                                          \u2022 Username / Device Name Col1 Col2\n0       You can manage your support experience through the Ma"
+    },
+    {
+        "id": "e4407480-6829-43e4-9020-f854060ba4bb",
+        "page": 5,
+        "text": " can manage your support experience through the MaaS360 Product Support  NaN     \n1  Page on the IBM Support Community. Here you can update a case, open a new case,  NaN  NaN\n2                                          chat with support and search old cases.       NaN"
+    },
+    {
+        "id": "223792ce-9721-46af-9bd2-66954afdb516",
+        "page": 6,
+        "text": "Case severity levels \n \nAlthough we strive to assist you with all issues in a timely manner, we use severity levels to separate \nmission critical issues from questions, allowing us to respond appropriately to each issue. The chart \nbelow defines the severity levels used within MaaS360 Technical Support. \n \nSeverity Level         Definition \n  \nCritical \n \n \n \n \n \n \nHigh \n \n \n \n \n \n \nMedium \n \n \n \n \n \n \nLow \n  \n\u2022 \nProblems or issues with the service that interrupt or \nprevent the entire customer "
+    },
+    {
+        "id": "ecd92e03-5f1d-4e98-b418-5af11a9be0f9",
+        "page": 6,
+        "text": "ce that interrupt or \nprevent the entire customer population from performing \nregular business operations \n \n\u2022 \nProblems or issues caused by the service having a \ncatastrophic impact on regular business operations. \n \n\u2022 \nProblems or issues with the service that interrupt or \nprevent a significant percentage of the customer \npopulation from performing regular business operations \n \n\u2022 \nProblems or issues caused by the service having a \nmajor impact on regular business operations \n \n\u2022 \nProblems or "
+    },
+    {
+        "id": "6f2ee721-1a23-42ef-8c89-3125b0d61bde",
+        "page": 6,
+        "text": " on regular business operations \n \n\u2022 \nProblems or issues with the service that interrupt or \nprevent a small percentage of the customer population \nfrom performing regular business operations \n \n\u2022 \nProblems or issues caused by the service having a \nsignificant impact on regular business operations \n \n\u2022 \nProblems or issues with the service that interrupt or prevent an \nindividual user from performing regular business operations \n \n\u2022 \nProblems or issues having a minor impact on regular \nbusiness o"
+    },
+    {
+        "id": "a5557b64-e64b-4835-b183-1d344115239e",
+        "page": 6,
+        "text": "ssues having a minor impact on regular \nbusiness operations \n \n\u2022 \nInformation requests \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n6 \n\n"
+    },
+    {
+        "id": "dca949c1-1200-457c-8394-ae12361fd778",
+        "page": 7,
+        "text": "Case response times \n \nWhen you create a case with MaaS360 Technical Support, you can expect a return \ncontact and status updates within the targeted response times listed below based on \nthe severity levels defined above: \n \n \nSeverity Level \nTargeted Initial Response Time1 Targeted Status Updates \nCritical \n30 minutes \n< 2 hours \nHigh \n1 hour \n< 4 hours \nMedium \n2 hours \n< 8 hours \nLow \n3 hours \n< 24 hours \n \n \nCase status \n \nA case can have one of the following statuses: \n \n \nStatus Type \nExp"
+    },
+    {
+        "id": "c084e5be-10e4-4605-9d3b-fe3787c3e8e4",
+        "page": 7,
+        "text": "e of the following statuses: \n \n \nStatus Type \nExplanation \nAssigned \nA case has been opened and assigned to a technical support specialist \nIn Progress \nWork has begun on the open case \nCustomer Update \nAwaiting information from the customer \nRequired \nResolved \nThe solution has been provided. The customer and MaaS360 agree to \nclose the case \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n1 Initial response times given above apply only to issues called in to MaaS360 Technical \nSupport.  \n \n7 \n\n"
+    },
+    {
+        "id": "550637cb-d895-4740-8ea7-03b7af5ad87c",
+        "page": 7,
+        "text": "alled in to MaaS360 Technical \nSupport.  \n \n7 \n\n"
+    },
+    {
+        "id": "d38564a7-cbcd-4961-9f74-fd8f98474843",
+        "page": 8,
+        "text": "Escalation management \n \nAn escalation elevates the urgency level of a situation to minimize business impact. A case may be \nescalated to receive more resources and management attention. An escalation may be requested \nby the customer, or initiated by MaaS360. If you would like to escalate an issue or are dissatisfied \nwith the handling of your case, contact your Account Manager. Your Account Manager will request \nthe escalation and notify the Support Manager. \n \nInternal escalation schedule \n \n"
+    },
+    {
+        "id": "55118f73-0865-45e9-b713-4fc46d255d42",
+        "page": 8,
+        "text": "pport Manager. \n \nInternal escalation schedule \n \nIf issues are not resolved in a timely manner, internal escalations and \nnotifications will occur according to the schedule below: \n \n \nSeverity \n \nLevel \n \nCritical \n \n \n \nFirst Point of Escalation Second Point of Escalation Third Point of Escalation \nIf the ticket is not resolved If the ticket is not resolved If the ticket is not \nin 4 hours: \nin 12 hours: \nresolved in 24 hours: \n \n\u2022 \nThe Customer \nService Manager \nis contacted by \nemail \n \n\u2022 \n"
+    },
+    {
+        "id": "9d10f5c1-5f27-418f-b392-25a3d09364b4",
+        "page": 8,
+        "text": "er \nService Manager \nis contacted by \nemail \n \n\u2022 \nThe Account \nManager is \ncontacted \nby email \n \n\u2022 \nOwnership of \nthe ticket is \ntransferred to a \nL3 technician \n \n\u2022 \nStatus updates are \nprovided to the \ncustomer and AM \nevery 2 hours \n \n \n\u2022 \nThe assignee is \n\u2022 \nThe assignee is \ncontacted for the \ncontacted for \nstatus \nthe status \n\u2022 \nThe Customer \n\u2022 \nThe COO is \nService Manager \ncontacted by \nis contacted by \nemail \nemail \n\u2022 \nStatus updates \n\u2022 \nStatus updates \nare provided to \nare provided to "
+    },
+    {
+        "id": "b074baf3-f6c8-4e48-b122-02e245e524ac",
+        "page": 8,
+        "text": "\nStatus updates \nare provided to \nare provided to \nthe customer, \nthe customer and \nAM, CS \nCS Management \nManagement \nevery 2 hours \nand COO every \n\u2022 \nAdditional \n2 hours \nescalation where \nappropriate \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n8 \n\n"
+    },
+    {
+        "id": "bc66bfe9-9485-4bf1-9ebc-02cb07d4500f",
+        "page": 9,
+        "text": " \nSeverity \nLevel \n  \nFirst Point of Escalation \nSecond Point of Escalation \nThird Point of Escalation \n \n \n \nHigh \n  \nIf the ticket is not resolved \nIf the ticket is not resolved \n \nin 12 hours: \nin 36 hours: \n  \nIf the ticket is not \nresolved in 48 hours: \n \n\u2022 \nThe \nassignee \nis \ncontacted for the \nstatus \n \n\u2022 \nThe Customer \nService Manager \nis contacted by \nemail \n \n\u2022 \nThe Account \nManager is \ncontacted by \nemail \n \n\u2022 \nStatus updates are \nprovided \nto \nthe \ncustomer and CS \nmanagement every \n"
+    },
+    {
+        "id": "f77bf0ff-83b4-4986-bcc1-cccf9384a9c0",
+        "page": 9,
+        "text": "ided \nto \nthe \ncustomer and CS \nmanagement every \n2 hours \n \n\u2022 \nOwnership \nof \nthe \nticket is transferred \nto a L3 technician \n \n\u2022 \nThe Account \nManager is \ncontacted by email \n \n\u2022 \nStatus updates are \nprovided to the \ncustomer, CS \nManagement and \nAM every 4 hours \n \n\u2022 \nAdditional \nescalation where \nappropriate \n \n\u2022 \nThe \nassignee \nis \ncontacted \nfor the status \n \n\u2022 \nThe \nCustomer \nService Director \nis contacted by \nemail \n \n\u2022 \nStatus updates \nare provided to \nthe customer, \nAM, CS \nManagement "
+    },
+    {
+        "id": "c46d1530-99b4-47dc-8b68-8f0e26fbb294",
+        "page": 9,
+        "text": "re provided to \nthe customer, \nAM, CS \nManagement \nevery 4 hours \n \nMedium \n \nIf the ticket is not resolved \nin 2 days: \n \n\u2022 \nThe \nassignee \nis \ncontacted for the \nstatus \n \n\u2022 \nThe Account \nManager is \ncontacted by email \n \n\u2022 \nStatus updates are \nprovided to the \ncustomer every 8 \nhours \n \nIf the ticket is not resolved \nin 6 days: \n \n\u2022 \nOwnership of the \nticket is transferred \nto the L3 technician \n \n\u2022 \nThe Customer \nService Manager is \ncontacted by email \n \n\u2022 \nStatus updates are \nprovided to th"
+    },
+    {
+        "id": "1172a726-9ef3-4054-a2fa-11c54186d002",
+        "page": 9,
+        "text": " by email \n \n\u2022 \nStatus updates are \nprovided to the \ncustomer and AM \nevery 8/24 hours \n \nIf the ticket is not \nresolved in 15 days: \n\u2022 \nThe assignee is \ncontacted for the \nstatus \n \n\u2022 \nStatus updates \nare provided to \nthe customer, \nAM and CS \nManagement \nevery 8 hours \n \n\u2022 \nAdditional \nescalation where \nappropriate \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n9 \n\n"
+    },
+    {
+        "id": "fcfdebc0-9140-4083-a33d-c8e00180d009",
+        "page": 10,
+        "text": "Appendix A: Technical Support contact information \n \n1. \nOn-site Level 2 Technician US \u2013 (800)-546-\n5750 United Kingdom \u2013 (800) 085-3140 \nFrance \u2013 (800) 944-304 \nIndia \u2013 (800) 440-7016 \nNew Zealand \u2013 (050) 861-7047 \nAustralia \u2013 (800) 713-826 \nInternational \u2013 (215) 664-1615 \n \nNative Japanese support will be provided during Japan\u2019s business hours, \nMonday through Friday.  \n \n2. On-Site Level 3 Technician \n \nCall the 800 number above and request a Level 3 Technician \n \nTeam Manager \u2013 Andrew \nClark"
+    },
+    {
+        "id": "3df0ba93-39ac-412b-8717-fbcff683d5a7",
+        "page": 10,
+        "text": "Level 3 Technician \n \nTeam Manager \u2013 Andrew \nClarke  \nOffice: 215-664-1650 \n \nMobile:215-896-4851 \naclarke@us.ibm.com \n \n \nProgram Director, \nMaaS360 Support \u2013 Chris \nRhein \nOffice: 215-664-1626 \nMobile: 216-206-9448 \ncrhein@us.ibm.com \n \nProgram Director, Customer Platform Services \u2013 \nNorton Brainard \n \nOffice: 215-664-1781 \nMobile: 215-421-9208 \nnorton@us.ibm.com \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n10 \n\n"
+    }
+]

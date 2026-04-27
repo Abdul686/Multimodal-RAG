@@ -1,0 +1,30 @@
+1.3
+Overview of the Categories of Machine Learning
+The three broad categories of machine learning are summarized in the following ﬁgure:
+Supervised learing, unsupervised learning, and reinforcement learning. Note that in this
+class, we will primarily focus on supervised learning, which is the “most developed” branch
+of machine learning. While we will also cover various unsupervised learning algorithms,
+reinforcement learning will be out of the scope of this class.
+Labeled data
+Direct feedback
+Predict outcome/future
+No labels/targets
+No feedback
+Find hidden structure in data
+Decision process
+Reward system
+Learn series of actions
+Reinforcement Learning
+Unsupervised Learning
+Supervised Learning
+Figure 3: Categories of Machine Learning (Source: Raschka & Mirjalili: Python Machine Learning,
+2nd Ed.)
+1.3.1
+Supervised Learning
+Supervised learning is the subcategory of machine learning that focuses on learning a classiﬁ-
+cation or regression model, that is, learning from labeled training data (i.e., inputs that also
+contain the desired outputs or targets; basically, “examples” of what we want to predict).
+x
+x
+1
+2

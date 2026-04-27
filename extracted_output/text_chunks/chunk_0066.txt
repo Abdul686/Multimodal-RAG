@@ -1,0 +1,8 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 13
+Note that optimization objectives are usually not the same in practice. For example, the
+optimization objective of the logistic regression algorithm is to minimize the negative log-
+likelihood (or binary cross-entropy), whereas the evaluation metric could be the classiﬁcation
+accuracy or misclassiﬁcation error.
+Also, while the list above indicates a linear workﬂow, in practice, we often jump back to

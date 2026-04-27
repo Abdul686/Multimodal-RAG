@@ -1,0 +1,6 @@
+with databases, etc (nowdays, the term is more or less synonymous to “data science”). We
+can then think of machine learning algorithms as tools within a data mining project. Data
+mining is not “just” but also emphasis data processing, visualization, and tasks that are
+traditionally not categorized as “machine learning” (for example, association rule mining).
+1.11.2
+Machine Learning, AI, and Deep Learning

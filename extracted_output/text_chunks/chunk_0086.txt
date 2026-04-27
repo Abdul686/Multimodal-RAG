@@ -1,0 +1,12 @@
+respect the the two diﬀerent goals “information” and “prediction.” He referred to the two
+approaches as the “data modeling culture” and the “algorithmic modeling culture.”
+y
+x
+nature
+There are two goals in analyzing the data:
+Prediction. To be able to predict what the responses
+are going to be to future input variables;
+Information. To extract some information about
+how nature is associating the response variables
+to the input variables.
+The values of the parameters are estimated from

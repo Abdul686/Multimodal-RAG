@@ -1,0 +1,6 @@
+function refers to the overall (average or summed) loss over the entire dataset.
+• Hypothesis: A hypothesis is a certain function that we believe (or hope) is similar
+to the true function, the target function that we want to model. In context of spam
+classiﬁcation, it would be a classiﬁcation rule we came up with that allows us to
+separate spam from non-spam emails.
+• Model: In the machine learning ﬁeld, the terms hypothesis and model are often used

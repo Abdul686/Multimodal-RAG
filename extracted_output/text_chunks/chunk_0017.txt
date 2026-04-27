@@ -1,0 +1,24 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 11
+• eager vs lazy;
+• batch vs online;
+• parametric vs nonparametric;
+• discriminative vs generative.
+These concepts or categorizations will become more clear once we discussed a few of the
+diﬀerent algorithms. However, below are brief descriptions of the various categorizations
+listed above.
+Eager vs lazy learners. Eager learners are algorithms that process training data imme-
+diately whereas lazy learners defer the processing step until the prediction. In fact, lazy
+learners do not have an explicit training step other than storing the training data. A pop-
+ular example of a lazy learner is the Nearest Neighbor algorithm, which we will discuss in
+the next lecture.
+Batch vs online learning. Batch learning refers to the fact that the model is learned
+on the entire set of training examples. Online learners, in contrast, learn from one training
+example at the time. It is not uncommon, in practical applications, to learn a model via
+batch learning and then update it later using online learning.
+Parametric vs nonparametric models. Parametric models are “ﬁxed” models, where
+we assume a certain functional form for f(x) = y. For example, linear regression can be
+considered as a parametric model with h(x) = w1x1 + ... + wmxm + b.
+Nonparametric
+models are more “ﬂexible” and do not have a pre-specﬁed number of parameters. In fact,

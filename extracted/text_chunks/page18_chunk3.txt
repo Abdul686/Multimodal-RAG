@@ -1,0 +1,12 @@
+Further, Breiman mentions three lessons learned in the statistical modeling and machine
+learning communities, which I summarized below:
+• Rashomon eﬀect; the the multiplicity of good models. Often we have mutliple good
+models that ﬁt the data well. If we have diﬀerent models that all ﬁt the data well,
+which one should we pick?
+• Occam’s razor. While we prefer favoring simple models, there is usually a conﬂict
+between accuracy and simplicity to varying degree (in later lectures, we will learn
+about techniques for selecting models within a “sweet spot” considering that this is a
+trade-oﬀ)
+• Bellman and the “curse of dimensionality.” Usually, having more data is con-
+sidered a good thing (i.e., more information). However, more data can be harmful to
+a model and make it more prone to overﬁtting (ﬁtting the training data too closely

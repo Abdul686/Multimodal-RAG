@@ -1,0 +1,9 @@
+ The image presents a flowchart titled "The traditional programming paradigm". This flowchart is divided into two main sections: the left side labeled "Machine learning is the field of study that gives computers the ability to be explicitly programmed" and the right side labeled "Mane programming". Both sides are linked by an arrow, symbolizing the flow or process from one section to the other.
+
+On the left side, there's a box with a computer icon inside it, labeled "Inputs" at the top and "Computer outputs" at the bottom, indicating the input-output relationship between machine learning algorithms and computers. Another box contains a quote from Arthur Samuel: "Machine learning is the field of study that gives computers the ability to be explicitly programmed". This suggests a connection between computer programs and the concept of explicit programming in machine learning.
+
+The right side of the flowchart depicts the "Mane programming" paradigm, which is represented by two main components: "Programmer" at the top left and "Machine learning outputs" at the bottom right. This side represents the process where a programmer interacts with the computer using machine learning algorithms to produce outputs.
+
+The flowchart also includes a quote from Arthur Samuel: "Mane programming is the field of study that gives computers the ability to be explicitly programmed", reinforcing the theme of explicit programming across both paradigms.
+
+Overall, the diagram serves as an educational tool illustrating the relationship between machine learning and traditional programming in computing. 

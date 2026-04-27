@@ -1,0 +1,31 @@
+on that dataset. In practice, we are often interested in the generalization performance of
+a model, which is the performance on new, unseen data that has the same distribution as
+the training data. The simplest way to estimate the generalization accuracy is to compute
+the accuracy on a reasonably sized unseen dataset (e.g., the test dataset that we set aside).
+However, there are several diﬀerent techniques to estimate the generalization performance
+which have diﬀerent strengths and weaknesses.
+Being such an important topic, we will
+devote a seperate lecture to model evaluation.
+1.8.4
+Prediction Error
+To introduce the notion of the prediction or misclassiﬁcation error more formally, consider
+the 0-1 loss function
+L(ˆy, y) =
+
+
+
+
+
+0
+if ˆy = y
+1
+if ˆy ̸= y,
+(11)
+where ˆy is the class label predicted by a given hypothesis h(x) = ˆy, and y is the ground
+truth (correct class label). Then, the prediction error can be deﬁned as the expected value
+ERR = E
+
+L( ˆY , Y )
+
+,
+(12)

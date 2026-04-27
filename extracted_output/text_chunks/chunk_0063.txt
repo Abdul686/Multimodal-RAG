@@ -1,0 +1,10 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 12
+• Analogizers: e.g., support vector machines
+Figure 11: 5 Tribes of Machine Learning. REPR=Representation, EVAL.=Evaluation metric,
+OPTIMIZ.=Optimization algorithm. (Source: Pedro Domingos, The Master Algorithm)
+1.8
+Components of Machine Learning Algorithms
+As it was already indicated in the ﬁgure of Pedro Domingo’s 5 Tribes of Machine Learning,
+there are several diﬀerent components of machine learning algorithms.

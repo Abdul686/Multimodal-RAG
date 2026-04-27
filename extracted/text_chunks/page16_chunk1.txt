@@ -1,0 +1,47 @@
+However, there are several diﬀerent techniques to estimate the generalization performance
+which have diﬀerent strengths and weaknesses.
+Being such an important topic, we will
+devote a seperate lecture to model evaluation.
+1.8.4
+Prediction Error
+To introduce the notion of the prediction or misclassiﬁcation error more formally, consider
+the 0-1 loss function
+L(ˆy, y) =
+
+
+
+
+
+0
+if ˆy = y
+1
+if ˆy ̸= y,
+(11)
+where ˆy is the class label predicted by a given hypothesis h(x) = ˆy, and y is the ground
+truth (correct class label). Then, the prediction error can be deﬁned as the expected value
+ERR = E
+
+L( ˆY , Y )
+
+,
+(12)
+which we can estimate from the test dataset Dtest:
+ERRDtest = 1
+n
+n
+X
+i=1
+L
+
+ˆy[i], y[i]
+,
+(13)
+where n is the number of examples in the test dataset, n = |Dtest|.
+As mentioned before, there are many, many more metrics, which can be more useful in
+specialized contexts, which will be discussed in future lectures. Some of the most popular
+metrics are:
+• Accuracy (1-Error)
+• ROC AUC
+• Precision
+• Recall
+• (Cross) Entropy

@@ -1,0 +1,14 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 15
+• Likelihood
+• Squared Error/MSE
+• L-norms
+• Utility
+• Fitness
+• . . .
+But more on other metrics in future lectures.
+1.9
+Diﬀerent Motivations for Studying Machine Learning
+There are several diﬀerent motivations or approaches we take when are studying ML. While
+the following bullet points attempt an overall categorization, there are many exceptions:

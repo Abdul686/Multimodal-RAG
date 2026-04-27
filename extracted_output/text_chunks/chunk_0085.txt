@@ -1,0 +1,8 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 16
+Figure 12: Evolved antenna (Source: https://en.wikipedia.org/wiki/Evolved antenna) via evolu-
+tionary algorithms; used on a 2006 NASA spacecraft.
+Back in 2001, Leo Breiman wrote an interesting, highly recommended article called “Sta-
+tistical Modeling: The Two Cultures”12 where he contrasted two diﬀerent approaches with
+respect the the two diﬀerent goals “information” and “prediction.” He referred to the two

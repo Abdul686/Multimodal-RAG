@@ -1,0 +1,21 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 5
+x
+y
+Figure 5: Illustration of a linear regression model with one feature variable (x1) and the target
+variable y. The dashed-line indicates the functional form of the linear regression model. (Source:
+Raschka & Mirjalili: Python Machine Learning, 2nd Ed.).
+1.3.2
+Unsupervised learning
+In contrast to supervised learning, unsupervised learning is a branch of machine learning
+that is concerned with unlabeled data. Common tasks in unsupervised learning are clustering
+analysis (assigning group memberships) and dimensionality reduction (compressing data
+onto a lower-dimensional subspace or manifold).
+x
+x
+1
+2
+Figure 6: Illustration of clustering, where the dashed lines indicate potential group membership
+assignments of unlabeled data points. (Source: Raschka & Mirjalili: Python Machine Learning,
+2nd Ed.).

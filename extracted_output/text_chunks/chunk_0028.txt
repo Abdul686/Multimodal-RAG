@@ -1,0 +1,26 @@
+the box complex and unknown. Their approach is to
+ﬁnd a function f!x"—an algorithm that operates on
+x to predict the responses y. Their black box looks
+like this:
+y
+x
+unknown
+decision trees
+neural nets
+Model validation. Measured by predictive accuracy.
+Figure 13: Three screenshots from Breiman’s “Statistical Modeling: The Two Cultures” paper.
+(A) the two overall motivations or goals in analyzing data.
+(B) The so-called “data modeling
+culture.” The so-called “algorithmic modeling” culture.
+The moral of the story is that whether to choose a “data model” or an “algorithmic model”
+really depends on the problem we want to solve, and it’s best to use the appropriate tool
+for the task. In this course, we will of course not be restricted to one kind or the other.
+We will cover techniques of what would ﬁt into the “data modeling culture” (Bayes optimal
+classiﬁers, Bayesian networks, naive Bayes, logistic regression, etc.) as well as “algorithmic
+approaches” (k-nearest neighbors, decision trees, support vector machines, etc.).
+Further, Breiman mentions three lessons learned in the statistical modeling and machine
+learning communities, which I summarized below:
+• Rashomon eﬀect; the the multiplicity of good models. Often we have mutliple good
+models that ﬁt the data well. If we have diﬀerent models that all ﬁt the data well,
+which one should we pick?
+• Occam’s razor. While we prefer favoring simple models, there is usually a conﬂict

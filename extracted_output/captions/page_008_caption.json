@@ -1,0 +1,7 @@
+{
+  "page_num": 8,
+  "caption": "1. This is an image of a page from a technical document that appears to be a flowchart or process diagram.\n2. The main components visible in the image include text boxes with descriptive labels and lines connecting them, indicating a sequence or process flow. There are also shapes like rectangles and diamonds that represent different elements of the system being described.\n3. The technical concepts or ideas illustrated in this document are related to an automotive model. Specifically, it depicts a flowchart or sequence diagram for how a vehicle's computer systems might function, with particular emphasis on the interaction between different parts of the car's architecture during what seems to be a \"scan\" process.\n4. The text visible in the image includes labels such as \"scan_time,\" which likely refers to the duration of time during each cycle of scanning or data processing within the vehicle's system. There are also annotations that detail specific steps or operations, but these are not fully legible due to the resolution and size of the text.\n5. The overall purpose or message of this visual is to provide a clear and structured representation of how different parts of a vehicle's onboard computer systems interact with each other during normal operation. It serves as a tool for understanding complex technical processes in the context of automotive electronics.",
+  "image_type": "vector_diagram",
+  "caption_length": 1380,
+  "timestamp": "2026-02-18T12:39:44.237292"
+}

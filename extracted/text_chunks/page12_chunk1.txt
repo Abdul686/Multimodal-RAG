@@ -1,0 +1,8 @@
+• Tree- or rule-based models (e.g., decision trees)
+• Graphical models (e.g., Bayesian networks)
+• Ensembles (e.g., Random Forest)
+• Instance-based learners (e.g., K-nearest neighbors)
+1.7.1
+Algorithm Categorization Schemes
+To aid our conceptual understsanding, each of the algorithms can be categorized into various
+categories.

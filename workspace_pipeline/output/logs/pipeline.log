@@ -1,0 +1,117 @@
+2026-02-18 16:04:18.188795 : Processing Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 16:04:21.588770 : Completed Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 16:04:21.589774 : Processing Copy of IBMMaaS360_Technical_Support_Guide.pdf
+2026-02-18 16:10:03.821852 : Processing Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 16:10:07.616922 : Completed Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 16:10:07.617771 : Processing Copy of IBMMaaS360_Technical_Support_Guide.pdf
+2026-02-18 16:10:10.826124 : Completed Copy of IBMMaaS360_Technical_Support_Guide.pdf
+2026-02-18 18:29:54,555  INFO      Found 2 PDF(s): ['Copy of IBMMaaS360_Best_Practices_for_Policies.pdf', 'Copy of IBMMaaS360_Technical_Support_Guide.pdf']
+2026-02-18 18:29:54,558  INFO      Use pytorch device_name: cpu
+2026-02-18 18:29:54,559  INFO      Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-18 18:29:55,350  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:55,352  WARNING   Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-18 18:29:55,396  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:55,658  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:55,696  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:55,964  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:56,005  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:56,288  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:56,328  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-02-18 18:29:56,681  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:56,721  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:56,963  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:57,003  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:57,238  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-02-18 18:29:57,502  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:57,540  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:58,013  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:58,052  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:58,320  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:58,363  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:58,626  INFO      HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-18 18:29:58,934  INFO      HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-18 18:29:59,345  INFO      HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-18 18:29:59,413  INFO      HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-02-18 18:29:59,753  INFO      HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-02-18 18:29:59,826  INFO      Processing: Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 18:30:00,791  INFO        Pages with text : 14
+2026-02-18 18:30:00,792  INFO        Table chunks    : 0
+2026-02-18 18:30:00,793  INFO        Text chunks     : 36
+2026-02-18 18:30:00,943  INFO        Saved image 4ff4d851-2bd3-4897-9138-b0ade3627885.jpeg (639x229, entropy=4.23)
+2026-02-18 18:30:00,949  INFO        Saved image 8cc9daea-df2f-455b-9830-cd1d35394a8c.jpeg (1002x261, entropy=4.34)
+2026-02-18 18:30:00,962  INFO        Saved image 5589fa9d-43c4-44c4-bd8a-b72debff8b58.jpeg (949x514, entropy=4.45)
+2026-02-18 18:30:00,968  INFO        Saved image 199543cd-332f-49fb-9332-2e6b9105b96e.jpeg (282x319, entropy=6.48)
+2026-02-18 18:30:00,976  INFO        Saved image cacc3042-4088-4168-8ee0-334092c73754.jpeg (499x544, entropy=3.84)
+2026-02-18 18:30:00,982  INFO        Saved image fbe87e82-a846-4f3a-adc5-72bc47eb6294.jpeg (486x489, entropy=3.71)
+2026-02-18 18:30:00,987  INFO        Saved image 93803676-029d-4d4e-b646-c3561ee124a2.jpeg (739x187, entropy=3.82)
+2026-02-18 18:30:00,996  INFO        Saved image 14a968c0-811f-4c26-a008-296e4348435b.jpeg (964x446, entropy=3.65)
+2026-02-18 18:30:01,004  INFO        Saved image da037c56-f26b-4fa0-9361-35309b2dc4f2.jpeg (983x284, entropy=4.09)
+2026-02-18 18:30:01,011  INFO        Saved image d10a340c-ce29-46f5-958d-bb3a86cb232b.jpeg (983x231, entropy=5.30)
+2026-02-18 18:30:01,016  INFO        Saved image e04a114c-c04d-4080-8234-7bc44a1de2c3.jpeg (1020x180, entropy=5.06)
+2026-02-18 18:30:01,017  INFO        Images saved    : 11
+2026-02-18 18:30:01,031  INFO      Processing: Copy of IBMMaaS360_Technical_Support_Guide.pdf
+2026-02-18 18:46:54,990  INFO      Found 2 PDF(s): ['Copy of IBMMaaS360_Best_Practices_for_Policies.pdf', 'Copy of IBMMaaS360_Technical_Support_Guide.pdf']
+2026-02-18 18:46:55,021  INFO      ------------------------------------------------------------
+2026-02-18 18:46:55,026  INFO      Processing: Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+2026-02-18 18:46:55,026  INFO      ------------------------------------------------------------
+2026-02-18 18:46:55,943  INFO        Pages with text : 14
+2026-02-18 18:46:55,944  INFO        Table chunks    : 0
+2026-02-18 18:46:55,945  INFO        Text chunks     : 36
+2026-02-18 18:46:56,017  INFO        Saved image a0f3ea89-cc06-45c3-ab8d-8300144adca3.jpeg (639x229, entropy=4.23)
+2026-02-18 18:46:56,022  INFO        Saved image dadc9a99-5a5c-484a-aad8-2fee528d308d.jpeg (1002x261, entropy=4.34)
+2026-02-18 18:46:56,039  INFO        Saved image f51512ac-6cbf-4c20-8927-6df4d0df0a7d.jpeg (949x514, entropy=4.45)
+2026-02-18 18:46:56,047  INFO        Saved image 49316b27-57e1-4936-a411-9b446e29b286.jpeg (282x319, entropy=6.48)
+2026-02-18 18:46:56,055  INFO        Saved image 1ca679a4-625b-47fb-9387-9778c04db128.jpeg (499x544, entropy=3.84)
+2026-02-18 18:46:56,063  INFO        Saved image d0035466-6e5d-44e6-a96c-ffb2051c12e3.jpeg (486x489, entropy=3.71)
+2026-02-18 18:46:56,069  INFO        Saved image 0feaf008-c510-42e0-a3ae-18a66c7d4e45.jpeg (739x187, entropy=3.82)
+2026-02-18 18:46:56,079  INFO        Saved image f0959064-7c46-492a-9f88-34dcee0f5eef.jpeg (964x446, entropy=3.65)
+2026-02-18 18:46:56,094  INFO        Saved image 0756fa6b-7d22-4dc8-a7cc-1435d5da54ae.jpeg (983x284, entropy=4.09)
+2026-02-18 18:46:56,101  INFO        Saved image 2a45bf74-cd9e-430c-90b2-1a79c5a9e063.jpeg (983x231, entropy=5.30)
+2026-02-18 18:46:56,106  INFO        Saved image ee616403-c980-43ae-84bf-988e6e849bc0.jpeg (1020x180, entropy=5.06)
+2026-02-18 18:46:56,107  INFO        Images saved    : 11
+2026-02-18 18:46:56,107  INFO        Captioning a0f3ea89... (page 7)
+2026-02-18 18:48:54,547  INFO          -> The image shows a section of a corporate PDF document with a heading that reads "Device Security." There is a checkbox w...
+2026-02-18 18:48:54,548  INFO        Captioning dadc9a99... (page 7)
+2026-02-18 18:50:30,160  INFO          -> The image shows a computer screen with a file open in Adobe Photoshop. In the file, there is a user interface with sever...
+2026-02-18 18:50:30,161  INFO        Captioning f51512ac... (page 9)
+2026-02-18 18:52:30,758  INFO          -> The image appears to be a screenshot of a computer screen displaying a user interface with various options related to so...
+2026-02-18 18:52:30,759  INFO        Captioning 49316b27... (page 10)
+2026-02-18 18:54:05,499  INFO          -> The image shows two smartphones displaying a screenshot of a web page with a search engine result. The website is not fu...
+2026-02-18 18:54:05,499  INFO        Captioning 1ca679a4... (page 11)
+2026-02-18 18:56:07,537  WARNING   LLaVA caption failed (page 11, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 18:56:07,538  INFO          -> [Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 18:56:07,538  INFO        Captioning d0035466... (page 11)
+2026-02-18 18:58:09,566  WARNING   LLaVA caption failed (page 11, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 18:58:09,567  INFO          -> [Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 18:58:09,567  INFO        Captioning 0feaf008... (page 11)
+2026-02-18 19:00:11,600  WARNING   LLaVA caption failed (page 11, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 19:00:11,601  INFO          -> [Image on page 11 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 19:00:11,601  INFO        Captioning f0959064... (page 12)
+2026-02-18 19:02:13,644  WARNING   LLaVA caption failed (page 12, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 19:02:13,646  INFO          -> [Image on page 12 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 19:02:13,647  INFO        Captioning 0756fa6b... (page 13)
+2026-02-18 19:07:03,852  WARNING   LLaVA caption failed (page 13, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 19:07:03,853  INFO          -> [Image on page 13 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 19:07:03,853  INFO        Captioning 2a45bf74... (page 14)
+2026-02-18 19:09:05,874  WARNING   LLaVA caption failed (page 14, Copy of IBMMaaS360_Best_Practices_for_Policies.pdf): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-18 19:09:05,875  INFO          -> [Image on page 14 of Copy of IBMMaaS360_Best_Practices_for_Policies.pdf - captioning unavailable]...
+2026-02-18 19:09:05,875  INFO        Captioning ee616403... (page 14)
+2026-02-18 19:10:53,261  INFO          -> The image is a screenshot of a computer screen displaying a spreadsheet with rows of data. Each row seems to contain inf...
+2026-02-18 19:10:53,261  INFO        Caption chunks  : 11
+2026-02-18 19:10:53,271  INFO      ------------------------------------------------------------
+2026-02-18 19:10:53,272  INFO      Processing: Copy of IBMMaaS360_Technical_Support_Guide.pdf
+2026-02-18 19:10:53,272  INFO      ------------------------------------------------------------
+2026-02-18 19:10:54,699  INFO        Pages with text : 10
+2026-02-18 19:10:54,699  INFO        Table chunks    : 3
+2026-02-18 19:10:54,700  INFO        Text chunks     : 26
+2026-02-18 19:10:54,799  INFO        Images saved    : 0
+2026-02-18 19:10:54,800  INFO        Caption chunks  : 0
+2026-02-18 19:10:54,860  INFO      Embedding 76 total chunks with [nomic-embed-text] ...
+2026-02-18 19:11:04,437  ERROR     Embedding failed for chunk 3: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/embeddings
+2026-02-18 19:11:41,296  INFO        Embedded 20/76 chunks ...
+2026-02-18 19:12:27,140  INFO        Embedded 40/76 chunks ...
+2026-02-18 19:13:16,849  INFO        Embedded 60/76 chunks ...
+2026-02-18 19:16:05,357  INFO      FAISS index saved: 76 vectors, dim=768
+2026-02-18 19:16:05,360  INFO      ------------------------------------------------------------
+2026-02-18 19:16:05,361  INFO      Pipeline complete. Total chunks indexed: 76
+2026-02-18 19:16:05,361  INFO      ------------------------------------------------------------

@@ -1,0 +1,28 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 8
+A crucial assumption we make in supervised learning is that the training examples have the
+same distribution as the test (future) examples. In real-world applications, this assumption
+is oftentimes violated, which is one of the common challenges in the ﬁeld.
+1.4.1
+Statistical Learning Notation
+Please note that the notation varies wildly across the literature, since machine learning is
+a ﬁeld that is popular across so many disciplines. For example, in the context of statistical
+learning theory, we can think of the dataset D = {< x[1], y[1] >, < x[2], y[2] > . . . , <
+x[n], y[n] >} as a sample from the population of all possible input-target pairs, and x[i] and
+y[i] are instances of two random variables X ∈X and Y ∈Y and that the training pairs are
+drawn from a joint distribution P(X, Y ) = P(X)P(Y |X).
+Given an error term ϵ we can then formulate the following relationship:
+Y = f(X) + ϵ.
+(5)
+The goal in statistical learning is then to estimate f, which can then be used to predict Y :
+ˆf(X) = ˆY .
+(6)
+1.5
+Data Representation and Mathematical Notation
+In previous section, we deﬁned refered to the ith pair in a labeled training set D as <
+x[i], y[i] >.
+We will adopt the convention to use italics for scalars, boldface characters for vectors, and
+uppercase boldface fonts for matrices.
+• x: A scalar denoting a single training example with 1 feature (e.g., the height of a
+person)

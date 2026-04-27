@@ -1,0 +1,15 @@
+the AI ﬁeld, in 19591. One quote that almost every introductory machine learning resource
+cites is the following, which summarizes the concept behind machine learning nicely and
+concisely:
+Machine learning is the ﬁeld of study that gives computers the ability to learn
+without being explicitly programmed. 2 — Arthur L. Samuel, AI pioneer, 1959
+Now, before we introduce machine learning more formally, here is what some other people
+said about the ﬁeld:
+The ﬁeld of machine learning is concerned with the question of how to construct
+computer programs that automatically improve with experience.
+— Tom Mitchell, Professor Machine Learning at Carnegie Mellon University and
+author of the popular “Machine Learning” textbook
+1Arthur L Samuel. “Some studies in machine learning using the game of checkers”. In: IBM Journal of
+research and development 3.3 (1959), pp. 210–229.
+2This is not a direct quote but a paraphrased version of Samuel’s sentence ”Programming computers to
+learn from experience should eventually eliminate the need for much of this detailed programming eﬀort.”

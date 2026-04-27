@@ -1,0 +1,7 @@
+• Constrained convex optimization (e.g., SVM);
+• Nonconvex optimization, here: using backpropagation, chain rule, reverse autodiﬀ.
+(e.g., neural networks).
+• Constrained nonconvex optimization (semi adversarial networks9, not covered in this
+course)
+There exists a number of diﬀerent algorithms for each optimization task category (for exam-
+ple, gradient descent or conjugate gradient, and quasi-Newton methods to optimize convex

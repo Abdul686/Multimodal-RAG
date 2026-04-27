@@ -1,0 +1,27 @@
+truth (correct class label). Then, the prediction error can be deﬁned as the expected value
+ERR = E
+
+L( ˆY , Y )
+
+,
+(12)
+which we can estimate from the test dataset Dtest:
+ERRDtest = 1
+n
+n
+X
+i=1
+L
+
+ˆy[i], y[i]
+,
+(13)
+where n is the number of examples in the test dataset, n = |Dtest|.
+As mentioned before, there are many, many more metrics, which can be more useful in
+specialized contexts, which will be discussed in future lectures. Some of the most popular
+metrics are:
+• Accuracy (1-Error)
+• ROC AUC
+• Precision
+• Recall
+• (Cross) Entropy

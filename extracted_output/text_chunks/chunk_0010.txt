@@ -1,0 +1,20 @@
+unsupervised learning. In semi-supervised learning tasks, some training examples contain
+outputs, but some do not. We then use the labeled training subset to label the unlabeled
+portion of the training set, which we then also utilize for model training.
+1.4
+Introduction to Supervised Learning
+Unless noted otherwise (later in future lectures), we will focus on supervised learning and
+classiﬁcation, the most prevalent form of machine learning, from now on.
+In supervised learning, we are given a labeled training dataset from which a machine learn-
+ing algorithm can learn a model that can predict labels of unlabeled data points. These
+unlabeled data points could be either test data points (for which we actually have labels
+but we withold them for testing purposes) or unlabeled data we will collect in future. For
+example, given a corpus of spam and non-spam email, a supervised learning task would be
+to learn a model that predicts to which class (spam or non-spam) new emails belong.
+More formally, we deﬁne h as the “hypothesis,” a function that we use to approximate some
+unknown function
+f(x) = y,
+(1)
+where x is a vector of input features associated with a training example or dataset instance
+(for example, the pixel values of an image) and y is the outcome we want to predict (e.g.,
+what class of object we see in an image). In other words, h(x) is a function that predicts y.

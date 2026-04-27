@@ -1,0 +1,5 @@
+linear regression, adaptive linear neurons, . . . )
+• Maximize log-likelihood or minimize cross-entropy loss (or cost) function
+• Minimize hinge loss (support vector machine)
+9Vahid Mirjalili et al. “Semi-Adversarial Networks: Convolutional Autoencoders for Imparting Privacy
+to Face Images”. In: 2018 International Conference on Biometrics (ICB). IEEE. 2018.

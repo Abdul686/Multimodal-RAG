@@ -1,0 +1,11 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 14
+1.8.2
+Evaluation
+1.8.3
+Intuition
+There are several diﬀerent evaluation metric to assess the performance of a model, and the
+most common ones will be discussed in future lectures. Unless noted otherwise, though, we
+will focus on the classiﬁcation accuracy (ACC) or misclassiﬁcation error (ERR = 1 −ACC).
+The classiﬁcation accuracy of an algorithm is usually evaluated empirically by counting the

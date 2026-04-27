@@ -1,0 +1,24 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 2
+Machine learning is the hot new thing.
+— John L. Hennessy, President of Stanford (2000–2016)
+A breakthrough in machine learning would be worth ten Microsofts.
+— Bill Gates, Microsoft Co-Founder
+Figure 1: Machine learning vs. “classic” programming.
+A bit more concrete is Tom Mitchell’s description from his Machine Learning book3:
+A computer program is said to learn from experience E with respect to some
+class of tasks T and performance measure P, if its performance at tasks in T, as
+measured by P, improves with experience E.
+— Tom Mitchell, Machine Learning Professor at Carnegie Mellon University
+To illustrate this quote with an example, consider the problem of recognizing handwritten
+digits:
+• Task T: classifying handwritten digits from images
+• Performance measure P : percentage of digits classiﬁed correctly
+• Training experience E: dataset of digits given classiﬁcations, e.g., MNIST4
+3Tom M Mitchell et al. “Machine learning.
+1997”.
+In: Burr Ridge, IL: McGraw Hill 45.37 (1997),
+pp. 870–877.
+4Yann LeCun et al. “Gradient-based learning applied to document recognition”. In: Proceedings of the
+IEEE 86.11 (1998), pp. 2278–2324.

@@ -1,0 +1,23 @@
+1.3.3
+Reinforcement learning
+Reinforcement is the process of learning from rewards while performing a series of actions.
+In reinforcement learning, we do not tell the learner or agent, for example, a (ro)bot, which
+action to take but merely assign a reward to each action and/or the overall outcome. Instead
+of having “correct/false” label for each step, the learner must discover or learn a behavior
+that maximizes the reward for a series of actions. In that sense, it is not a supervised setting
+and somewhat related to unsupervised learning; however, reinforcement learning really is
+its own category of machine learning. Reinforcement learning will not be covered further in
+this class.
+Typical applications of reinforcement learning involve playing games (chess, Go, Atari video
+games) and some form of robots, e.g., drones, warehouse robots, and more recently self-
+driving cars.
+Agent
+Environment
+Reward
+State
+Action
+Figure 7: Illustration of reinforcement learning (Source: Raschka & Mirjalili: Python Machine
+Learning, 2nd Ed.).
+1.3.4
+Semi-supervised learning
+Losely speaking, semi-supervised learning can be described as a mix between supervised and

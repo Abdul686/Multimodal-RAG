@@ -1,0 +1,19 @@
+• Combinatorial search, greedy search (e.g., decision trees over, not within nodes);
+• Unconstrained convex optimization (e.g., logistic regression);
+• Constrained convex optimization (e.g., SVM);
+• Nonconvex optimization, here: using backpropagation, chain rule, reverse autodiﬀ.
+(e.g., neural networks).
+• Constrained nonconvex optimization (semi adversarial networks9, not covered in this
+course)
+There exists a number of diﬀerent algorithms for each optimization task category (for exam-
+ple, gradient descent or conjugate gradient, and quasi-Newton methods to optimize convex
+optimization problems). Also, the objective functions that we optimize can take diﬀerent
+forms. Below are some examples:
+• Maximize the posterior probabilities (e.g., naive Bayes)
+• Maximize a ﬁtness function (genetic programming)
+• Maximize the total reward/value function (reinforcement learning)
+• Maximize information gain/minimize child node impurities (CART decision tree clas-
+siﬁcation)
+• Minimize a mean squared error cost (or loss) function (CART, decision tree regression,
+linear regression, adaptive linear neurons, . . . )
+• Maximize log-likelihood or minimize cross-entropy loss (or cost) function

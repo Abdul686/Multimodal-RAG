@@ -1,0 +1,4 @@
+recognition and natural language processing. We will talk more about deep learning toward
+the end of this class.
+13David H Wolpert. “The lack of a priori distinctions between learning algorithms”. In: Neural compu-
+tation 8.7 (1996), pp. 1341–1390.

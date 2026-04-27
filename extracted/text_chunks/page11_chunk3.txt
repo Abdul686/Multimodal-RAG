@@ -1,0 +1,7 @@
+performance in practical problems.
+5George Cybenko.
+“Approximations by superpositions of a sigmoidal function”.
+In: Mathematics of
+Control, Signals and Systems 2 (1989), pp. 183–192.
+6Bal´azs Csan´ad Cs´aji. “Approximation with artiﬁcial neural networks”. In: Faculty of Sciences, Etvs
+Lornd University, Hungary 24 (2001), p. 48.

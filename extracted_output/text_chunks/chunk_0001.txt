@@ -1,0 +1,30 @@
+9
+1.7
+Classes of Machine Learning Algorithms . . . . . . . . . . . . . . . . . . . . .
+10
+1.7.1
+Algorithm Categorization Schemes . . . . . . . . . . . . . . . . . . . .
+10
+1.7.2
+Pedro Domingo’s 5 Tribes of Machine Learning . . . . . . . . . . . . .
+11
+1.8
+Components of Machine Learning Algorithms . . . . . . . . . . . . . . . . . .
+12
+1.8.1
+Training . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+13
+1.8.2
+Evaluation
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+1.8.3
+Intuition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+1.8.4
+Prediction Error
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+1.9
+Diﬀerent Motivations for Studying Machine Learning . . . . . . . . . . . . . .
+15

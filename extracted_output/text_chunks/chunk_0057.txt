@@ -1,0 +1,18 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 20
+1.14
+Glossary
+Machine learning borrows concepts from many other ﬁelds and redeﬁnes what has been
+known in other ﬁelds under diﬀerent names. Below is a small glossary of machine learning-
+specﬁc terms along with some key concepts to help navigate the machine learning literature.
+• Training example: A row in the table representing the dataset. Synonymous to
+an observation, training record, training instance, training sample (in some contexts,
+sample refers to a collection of training examples).
+• Training: model ﬁtting, for parametric models similar to parameter estimation.
+• Feature, x: a column in the table representing the dataset. Synonymous to predictor,
+variable, input, attribute.
+• Target, y: Synonymous to outcome, output, response variable, dependent variable,
+(class) label, ground truth.
+• Predicted output, ˆy: use this to distinguish from targets; here, means output from
+the model.

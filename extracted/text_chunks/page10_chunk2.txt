@@ -1,0 +1,28 @@
+height, weight, and age of a person), represented as a column vector (i.e., a matrix
+with 1 column, x ∈Rm),
+x =
+
+
+x1
+x2
+...
+xm
+
+.
+(7)
+(Note that most programming languages, incl. Python, start indexing at 0!)
+• X: Design matrix, X ∈Rn×m, which stores n training examples, where m is the
+number of features.
+X =
+
+
+xT
+1
+xT
+2
+...
+xT
+n
+
+.
+(8)

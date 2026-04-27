@@ -1,0 +1,62 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 9
+Note that in order to distinguish the feature index and the training example index, we will
+use a square-bracket superscript notation to refer to the ith training example and a regular
+subscript notation to refer to the jth feature:
+X =
+
+
+x[1]
+1
+x[1]
+2
+· · ·
+x[1]
+m
+x[2]
+1
+x[2]
+2
+· · ·
+x[2]
+m
+...
+...
+...
+...
+x[n]
+1
+x[n]
+2
+· · ·
+x[n]
+m
+
+
+.
+(9)
+The corresponding targets are represented in a column vector y,
+y ∈Rn :
+y =
+
+
+y[1]
+y[2]
+...
+y[n]
+
+.
+(10)
+1.6
+Hypothesis space
+In the previous section on supervised learning, we deﬁned the hypothesis h(x) to predict
+a target y. Machine learning algorithms sample from a hypothesis space that is usually
+smaller than the entire space of all possible hypotheses H – an exhaustive search covering
+all h ∈H would be computationally infeasible since H grows exponentially with the size
+(dimensionality) of the training set. This is illustrated in the following paragraph.
+Assume we are given a dataset with 4 features and 3 class labels, the class label (y ∈
+{Setosa, Versicolor, Virginica}). Also, assume all features are binary. Given 4 features with
+binary values (True, False), we have 24 = 16 diﬀerent feature combinations (see table below).
+Now, of the 16 rules, we have three classes to consider (Setosa, Versicolor, Virginica). Hence,
+we have 316 = 43, 046, 721 potential combinations of 16 rules that we can evaluate (this is

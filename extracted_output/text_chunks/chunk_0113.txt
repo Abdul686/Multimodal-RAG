@@ -1,0 +1,7 @@
+• Target, y: Synonymous to outcome, output, response variable, dependent variable,
+(class) label, ground truth.
+• Predicted output, ˆy: use this to distinguish from targets; here, means output from
+the model.
+• Loss function: Often used synomymously with cost function; sometimes also called
+error function. In some contexts the loss for a single data point, whereas the cost
+function refers to the overall (average or summed) loss over the entire dataset.

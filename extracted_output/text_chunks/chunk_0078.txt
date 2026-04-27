@@ -1,0 +1,8 @@
+As mentioned before, there are many, many more metrics, which can be more useful in
+specialized contexts, which will be discussed in future lectures. Some of the most popular
+metrics are:
+• Accuracy (1-Error)
+• ROC AUC
+• Precision
+• Recall
+• (Cross) Entropy

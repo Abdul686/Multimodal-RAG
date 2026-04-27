@@ -1,0 +1,47 @@
+In classiﬁcation, we deﬁne the hypothesis function as
+h : X →Y,
+(2)
+where X = Rm and Y = {1, ..., k} with class labels k. in the special case of binary classiﬁ-
+cation, we have Y = {0, 1} (or Y = {−1, 1}).
+And in regression, the task is to learn a function
+h : Rm →R.
+(3)
+Given a training set
+D = {< x[i], y[i] >, i = 1, . . . , n},
+(4)
+we denote the ith training example as < x[i], y[i] >. Please note that the superscript [i] is
+unrelated to exponentiation, and we choose this rather unconvential notational convention
+for reasons that will become apparent later in this lecture. Note that a critical assumption
+for (most) machine learning theory is that the training examples are i.i.d. (independent and
+indentically distributed).
+Machine Learning
+Algorithm
+New Data
+Predictive Model
+Prediction
+Labels
+Training Data
+Figure 8: Rough overview of the supervised learning process.
+Labels
+Raw
+Data
+Training Dataset
+Test Dataset
+Labels
+New Data
+Labels
+Learning
+Algorithm
+Preprocessing
+Learning
+Evaluation
+Prediction
+Final Model
+Feature Extraction and Scaling
+Feature Selection
+Dimensionality Reduction
+Sampling
+Model Selection
+Cross-Validation
+Performance Metrics
+Hyperparameter Optimization

@@ -1,0 +1,8 @@
+cation or regression model, that is, learning from labeled training data (i.e., inputs that also
+contain the desired outputs or targets; basically, “examples” of what we want to predict).
+x
+x
+1
+2
+Figure 4: Illustration of a binary classiﬁcation problem (plus, minus) and two feature variable (x1
+and x2). (Source: Raschka & Mirjalili: Python Machine Learning, 2nd Ed.).

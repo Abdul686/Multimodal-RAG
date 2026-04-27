@@ -1,0 +1,5 @@
+As mentioned in earlier section, when we are applying machine learning to real-world prob-
+lem solving, we need to deﬁne the overall objective ﬁrst and then choose the right tool for
+the task. Unfortunately, as a rule of thumb, simpler models are usually associated with
+lower accuracy. Hence, when we are choosing modeling approaches or learning algorithms,
+we have to think about whether the emphasis is on understanding a phenomenon or mak-

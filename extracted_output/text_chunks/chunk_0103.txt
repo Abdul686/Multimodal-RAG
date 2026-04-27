@@ -1,0 +1,14 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 18
+Or in short, machine learning (and deep learning) deﬁnitely helps to develop “AI,” however,
+AI doesn’t necessarily have to be developed using machine learning – although, machine
+learning makes “AI” much more convenient.
+Machine Learning
+AI
+Deep Learning
+a system that is 
+“intelligent” through rules
+self-learning algorithms that
+learn models from “data”
+particular, multi-layered models

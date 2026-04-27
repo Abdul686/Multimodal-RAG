@@ -1,0 +1,6 @@
+unknown function
+f(x) = y,
+(1)
+where x is a vector of input features associated with a training example or dataset instance
+(for example, the pixel values of an image) and y is the outcome we want to predict (e.g.,
+what class of object we see in an image). In other words, h(x) is a function that predicts y.

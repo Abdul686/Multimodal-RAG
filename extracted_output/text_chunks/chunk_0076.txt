@@ -1,0 +1,19 @@
+which have diﬀerent strengths and weaknesses.
+Being such an important topic, we will
+devote a seperate lecture to model evaluation.
+1.8.4
+Prediction Error
+To introduce the notion of the prediction or misclassiﬁcation error more formally, consider
+the 0-1 loss function
+L(ˆy, y) =
+
+
+
+
+
+0
+if ˆy = y
+1
+if ˆy ̸= y,
+(11)
+where ˆy is the class label predicted by a given hypothesis h(x) = ˆy, and y is the ground

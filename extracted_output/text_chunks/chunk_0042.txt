@@ -1,0 +1,14 @@
+Note that machine learning was originally inspired by neuroscience, when the ﬁrst attempt
+of an artiﬁcial neuron, the McCulloch-Pitts Neuron10, was modeled after a biological neuron
+and letter lead to the popular perceptron algorithm by Frank Rosenblatt11 – more on that
+in later lectures.
+1.10
+On Black Boxes & Interpretability
+As mentioned in earlier section, when we are applying machine learning to real-world prob-
+lem solving, we need to deﬁne the overall objective ﬁrst and then choose the right tool for
+the task. Unfortunately, as a rule of thumb, simpler models are usually associated with
+lower accuracy. Hence, when we are choosing modeling approaches or learning algorithms,
+we have to think about whether the emphasis is on understanding a phenomenon or mak-
+ing accurate predictions. Then, the problem becomes how meaningful the insights into a
+modeling procedure are if the predictions are not accurate. (I.e., what is it good for if I
+understand the model if the model is wrong).

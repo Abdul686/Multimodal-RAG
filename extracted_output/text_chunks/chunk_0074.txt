@@ -1,0 +1,5 @@
+The classiﬁcation accuracy of an algorithm is usually evaluated empirically by counting the
+fraction of correctly classiﬁed instances considering all instances that the model attempted
+to classify. For instance, if we have a test dataset of 100 instances and a model classiﬁed
+7,000 out of 10,000 instances correctly, then we say that the model has a 70% accuracy
+on that dataset. In practice, we are often interested in the generalization performance of

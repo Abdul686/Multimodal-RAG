@@ -1,0 +1,9 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 20
+1.14
+Glossary
+Machine learning borrows concepts from many other ﬁelds and redeﬁnes what has been
+known in other ﬁelds under diﬀerent names. Below is a small glossary of machine learning-
+specﬁc terms along with some key concepts to help navigate the machine learning literature.
+• Training example: A row in the table representing the dataset. Synonymous to

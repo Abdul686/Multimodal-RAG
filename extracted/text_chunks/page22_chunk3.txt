@@ -1,0 +1,6 @@
+ing algorithm – for example, the regularization strength of an L2 penalty in the mean
+squared error cost function of linear regression, or a value for setting the maximum
+depth of a decision tree. In contrast, model parameters are the parameters that a
+learning algorithm ﬁts to the training data – the parameters of the model itself. For
+example, the weight coeﬃcients (or slope) of a linear regression line and its bias (or
+y-axis intercept) term are model parameters.

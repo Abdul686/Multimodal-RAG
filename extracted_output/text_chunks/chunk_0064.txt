@@ -1,0 +1,7 @@
+there are several diﬀerent components of machine learning algorithms.
+Representation. The ﬁrst component is the “representation,” i.e., which hypotheses we
+can represent given a certain algorithm class.
+Optimization. The second component is the optimization metric that we use to ﬁt the
+model.
+Evaluation. The evaluation component is the step where we evaluate the performance of
+the model after model ﬁtting.

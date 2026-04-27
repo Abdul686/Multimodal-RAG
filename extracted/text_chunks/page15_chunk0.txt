@@ -1,0 +1,18 @@
+Note that optimization objectives are usually not the same in practice. For example, the
+optimization objective of the logistic regression algorithm is to minimize the negative log-
+likelihood (or binary cross-entropy), whereas the evaluation metric could be the classiﬁcation
+accuracy or misclassiﬁcation error.
+Also, while the list above indicates a linear workﬂow, in practice, we often jump back to
+previous steps and e.g., collect more data, try out diﬀerent algorithms, and/or tune the
+“knobs” (i.e., “hyperparameters”) of learning algorithms.
+The following two subsections will provide a short overview of the optimization (training)
+and evaluation parts.
+1.8.1
+Training
+Training/ﬁtting a classiﬁcation or regression model typically involves the use of an optimiza-
+tion algorithms that optimizes an objective function (e.g., maximizing the log-likelihood or
+minimizing mean squared error). Some of the methods that we will cover in this course are
+the following:
+• Combinatorial search, greedy search (e.g., decision trees over, not within nodes);
+• Unconstrained convex optimization (e.g., logistic regression);
+• Constrained convex optimization (e.g., SVM);

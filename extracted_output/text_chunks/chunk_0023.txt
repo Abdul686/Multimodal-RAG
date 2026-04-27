@@ -1,0 +1,35 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 14
+1.8.2
+Evaluation
+1.8.3
+Intuition
+There are several diﬀerent evaluation metric to assess the performance of a model, and the
+most common ones will be discussed in future lectures. Unless noted otherwise, though, we
+will focus on the classiﬁcation accuracy (ACC) or misclassiﬁcation error (ERR = 1 −ACC).
+The classiﬁcation accuracy of an algorithm is usually evaluated empirically by counting the
+fraction of correctly classiﬁed instances considering all instances that the model attempted
+to classify. For instance, if we have a test dataset of 100 instances and a model classiﬁed
+7,000 out of 10,000 instances correctly, then we say that the model has a 70% accuracy
+on that dataset. In practice, we are often interested in the generalization performance of
+a model, which is the performance on new, unseen data that has the same distribution as
+the training data. The simplest way to estimate the generalization accuracy is to compute
+the accuracy on a reasonably sized unseen dataset (e.g., the test dataset that we set aside).
+However, there are several diﬀerent techniques to estimate the generalization performance
+which have diﬀerent strengths and weaknesses.
+Being such an important topic, we will
+devote a seperate lecture to model evaluation.
+1.8.4
+Prediction Error
+To introduce the notion of the prediction or misclassiﬁcation error more formally, consider
+the 0-1 loss function
+L(ˆy, y) =
+
+
+
+
+
+0
+if ˆy = y
+1

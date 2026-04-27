@@ -1,0 +1,14 @@
+(class) label, ground truth.
+• Predicted output, ˆy: use this to distinguish from targets; here, means output from
+the model.
+• Loss function: Often used synomymously with cost function; sometimes also called
+error function. In some contexts the loss for a single data point, whereas the cost
+function refers to the overall (average or summed) loss over the entire dataset.
+• Hypothesis: A hypothesis is a certain function that we believe (or hope) is similar
+to the true function, the target function that we want to model. In context of spam
+classiﬁcation, it would be a classiﬁcation rule we came up with that allows us to
+separate spam from non-spam emails.
+• Model: In the machine learning ﬁeld, the terms hypothesis and model are often used
+interchangeably. In other sciences, they can have diﬀerent meanings: A hypothesis
+could be the “educated guess” by the scientist, and the model would be the manifes-
+tation of this guess to test this hypothesis.

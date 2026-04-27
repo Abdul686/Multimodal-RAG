@@ -1,0 +1,6 @@
+(B) The so-called “data modeling
+culture.” The so-called “algorithmic modeling” culture.
+The moral of the story is that whether to choose a “data model” or an “algorithmic model”
+really depends on the problem we want to solve, and it’s best to use the appropriate tool
+for the task. In this course, we will of course not be restricted to one kind or the other.
+We will cover techniques of what would ﬁt into the “data modeling culture” (Bayes optimal

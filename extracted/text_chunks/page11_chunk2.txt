@@ -1,0 +1,11 @@
+learning to reduce the search space within the hypothesis space. (A neural network with a
+single hidden layer, a ﬁnite number of neurons, and non-linear activation functions such as
+sigmoid units, was proved to be a universal function approximator5. However, the concept
+of universal function approximation6 does not imply practicality, usefulness, or adequate
+performance in practical problems.
+5George Cybenko.
+“Approximations by superpositions of a sigmoidal function”.
+In: Mathematics of
+Control, Signals and Systems 2 (1989), pp. 183–192.
+6Bal´azs Csan´ad Cs´aji. “Approximation with artiﬁcial neural networks”. In: Faculty of Sciences, Etvs
+Lornd University, Hungary 24 (2001), p. 48.

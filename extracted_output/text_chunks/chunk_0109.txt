@@ -1,0 +1,6 @@
+by Jake VanderPlas; Source: https://speakerdeck.com/jakevdp/the-state-of-the-stack-scipy-2015-
+keynote?slide=8). The graphic is structured in terms of “low level” to “high level.” For example,
+NumPy is a numerical array library for Python. SciPy is a package with scientiﬁc computing func-
+tions that extends/depends on NumPy. Scikit-learn is a machine learning library that uses both
+NumPy and SciPy.
+The Python-topics we will make use of in this course are the following:

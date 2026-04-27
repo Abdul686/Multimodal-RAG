@@ -1,0 +1,9 @@
+example, given a corpus of spam and non-spam email, a supervised learning task would be
+to learn a model that predicts to which class (spam or non-spam) new emails belong.
+More formally, we deﬁne h as the “hypothesis,” a function that we use to approximate some
+unknown function
+f(x) = y,
+(1)
+where x is a vector of input features associated with a training example or dataset instance
+(for example, the pixel values of an image) and y is the outcome we want to predict (e.g.,
+what class of object we see in an image). In other words, h(x) is a function that predicts y.

@@ -1,0 +1,20 @@
+[
+  {
+    "pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "mode": "vision",
+    "text_chunks": 45,
+    "table_chunks": 11,
+    "images_saved": 11,
+    "caption_chunks": 11,
+    "timestamp": "2026-02-20T12:13:09.639666"
+  },
+  {
+    "pdf": "Copy of IBMMaaS360_Technical_Support_Guide.pdf",
+    "mode": "vision",
+    "text_chunks": 30,
+    "table_chunks": 9,
+    "images_saved": 0,
+    "caption_chunks": 0,
+    "timestamp": "2026-02-20T12:13:25.080361"
+  }
+]

@@ -1,0 +1,13 @@
+Data Preprocessing
+Part III: Tree-Based Methods
+Decision Trees
+Ensemble Methods
+Part IV: Evaluation
+Model Selection & Evaluation 1
+Model Selection & Evaluation 2
+Part V: Dimensionality Reduction
+Feature Selection
+Feature Extraction
+Part V: Bayesian Learning
+Bayes Classiﬁers
+Text Data & Sentiment Analysis

@@ -1,0 +1,29 @@
+Entire hypothesis space
+Hypothesis space
+a particular learning
+algorithm can sample
+Hypothesis space
+a particular learning
+algorithm category
+has access to
+Particular hypothesis
+(i.e., a model/classifier)
+Figure 10: Selecting a hypothesis from a hypothesis space.
+Typically, the number of training examples required is proportional to the ﬂexibility of the
+learning algorithms. I.e., we need more training for models with
+• a large number of parameters to ﬁt;
+• a large number of “knobs” to tune (hyperparameters);
+• a large size of the hypothesis set to select from.
+(As a rule of thumb, the more parameter to ﬁt and/or hyperparameters to tune, the larger
+the set of hypotheses to choose from).
+1.7
+Classes of Machine Learning Algorithms
+Below are some classes of algorithms that were are going to discuss in this class:
+• Generalized linear models (e.g., logistic regression)
+• Support vector machines (e.g., linear SVM, RBF-kernel SVM)
+• Artiﬁcial neural networks (e.g., multi-layer perceptrons)
+• Tree- or rule-based models (e.g., decision trees)
+• Graphical models (e.g., Bayesian networks)
+• Ensembles (e.g., Random Forest)
+• Instance-based learners (e.g., K-nearest neighbors)
+1.7.1

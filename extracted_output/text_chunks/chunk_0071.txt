@@ -1,0 +1,7 @@
+• Maximize information gain/minimize child node impurities (CART decision tree clas-
+siﬁcation)
+• Minimize a mean squared error cost (or loss) function (CART, decision tree regression,
+linear regression, adaptive linear neurons, . . . )
+• Maximize log-likelihood or minimize cross-entropy loss (or cost) function
+• Minimize hinge loss (support vector machine)
+9Vahid Mirjalili et al. “Semi-Adversarial Networks: Convolutional Autoencoders for Imparting Privacy

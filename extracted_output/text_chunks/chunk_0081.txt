@@ -1,0 +1,7 @@
+Note that machine learning was originally inspired by neuroscience, when the ﬁrst attempt
+of an artiﬁcial neuron, the McCulloch-Pitts Neuron10, was modeled after a biological neuron
+and letter lead to the popular perceptron algorithm by Frank Rosenblatt11 – more on that
+in later lectures.
+1.10
+On Black Boxes & Interpretability
+As mentioned in earlier section, when we are applying machine learning to real-world prob-

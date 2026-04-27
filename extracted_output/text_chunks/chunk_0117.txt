@@ -1,0 +1,6 @@
+a machine learning algorithm). A classiﬁer is a hypothesis or discrete-valued function
+that is used to assign (categorical) class labels to particular data points. In an email
+classiﬁcation example, this classiﬁer could be a hypothesis for labeling emails as spam
+or non-spam.
+Yet, a hypothesis must not necessarily be synonymous to the term
+classiﬁer. In a diﬀerent application, our hypothesis could be a function for mapping

@@ -1,0 +1,97 @@
+2026-02-20 11:55:53,397  INFO      PDFs: ['Copy of IBMMaaS360_Best_Practices_for_Policies.pdf', 'Copy of IBMMaaS360_Technical_Support_Guide.pdf']
+2026-02-20 11:55:53,398  INFO      Mode: VISION | MAX_TOKENS=512 | OVERLAP=64
+2026-02-20 11:55:53,398  INFO      ------------------------------------------------------------
+  Copy of IBMMaaS360_Best_Practices_for_Policies.pdf
+------------------------------------------------------------
+2026-02-20 11:55:55,776  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:55,786  INFO        [Vision] Page 1/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (71 chars)
+2026-02-20 11:55:56,214  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:56,253  INFO        [Vision] Page 2/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (859 chars)
+2026-02-20 11:55:56,834  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:56,837  INFO        [Vision] Page 3/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (2459 chars)
+2026-02-20 11:55:57,017  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:57,019  INFO        [Vision] Page 6/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1297 chars)
+2026-02-20 11:55:57,145  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:57,146  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:57,244  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:57,247  INFO        [Vision] Page 4/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (2096 chars)
+2026-02-20 11:55:57,310  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:57,312  INFO        [Vision] Page 5/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1920 chars)
+2026-02-20 11:55:57,425  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:57,469  INFO        [Vision] Page 7/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (2405 chars)
+2026-02-20 11:55:57,499  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:57,500  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:57,521  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:57,522  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:57,555  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:57,556  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:57,611  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:57,613  INFO        [Vision] Page 8/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1765 chars)
+2026-02-20 11:55:57,791  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:57,793  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:58,160  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:55:58,161  INFO        [Vision] Page 9/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1987 chars)
+2026-02-20 11:55:58,425  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:58,426  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:58,816  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:58,818  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:58,840  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:58,841  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:58,935  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:58,936  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:55:59,141  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:55:59,142  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 11:56:00,092  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:56:00,093  WARNING     [Vision] Page 13 failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-maverick-17b-128e-instruct` in organization `org_01kf36tbz1fpxsq3q35pzqa60s` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5912, Requested 105. Please try again in 170ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-02-20 11:56:00,122  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:56:00,123  WARNING     [Vision] Page 12 failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-maverick-17b-128e-instruct` in organization `org_01kf36tbz1fpxsq3q35pzqa60s` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5908, Requested 105. Please try again in 130ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-02-20 11:56:00,508  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 11:56:00,509  WARNING     [Vision] Page 14 failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-maverick-17b-128e-instruct` in organization `org_01kf36tbz1fpxsq3q35pzqa60s` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5974, Requested 105. Please try again in 790ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-02-20 11:56:00,917  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:56:00,920  INFO        [Vision] Page 10/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1435 chars)
+2026-02-20 11:56:01,990  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 11:56:01,992  INFO        [Vision] Page 11/Copy of IBMMaaS360_Best_Practices_for_Policies.pdf (1753 chars)
+2026-02-20 11:56:02,858  INFO        text=45 table=11
+2026-02-20 12:13:09,609  WARNING   LLaVA failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2026-02-20 12:13:09,639  INFO      ------------------------------------------------------------
+  Copy of IBMMaaS360_Technical_Support_Guide.pdf
+------------------------------------------------------------
+2026-02-20 12:13:15,689  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:15,696  INFO        [Vision] Page 6/Copy of IBMMaaS360_Technical_Support_Guide.pdf (1370 chars)
+2026-02-20 12:13:15,711  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:15,715  INFO        [Vision] Page 7/Copy of IBMMaaS360_Technical_Support_Guide.pdf (914 chars)
+2026-02-20 12:13:15,728  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:15,732  INFO        [Vision] Page 1/Copy of IBMMaaS360_Technical_Support_Guide.pdf (1424 chars)
+2026-02-20 12:13:15,754  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:15,757  INFO        [Vision] Page 2/Copy of IBMMaaS360_Technical_Support_Guide.pdf (1053 chars)
+2026-02-20 12:13:15,832  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:15,834  INFO        [Vision] Page 3/Copy of IBMMaaS360_Technical_Support_Guide.pdf (1372 chars)
+2026-02-20 12:13:15,871  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:15,873  INFO      Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-02-20 12:13:15,896  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:15,898  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 12:13:15,900  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:15,902  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 12:13:16,277  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:16,280  INFO        [Vision] Page 5/Copy of IBMMaaS360_Technical_Support_Guide.pdf (1678 chars)
+2026-02-20 12:13:16,968  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:17,012  INFO        [Vision] Page 4/Copy of IBMMaaS360_Technical_Support_Guide.pdf (3181 chars)
+2026-02-20 12:13:17,080  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:17,082  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 12:13:17,107  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:17,109  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-02-20 12:13:18,279  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:18,283  WARNING     [Vision] Page 9 failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-maverick-17b-128e-instruct` in organization `org_01kf36tbz1fpxsq3q35pzqa60s` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5974, Requested 105. Please try again in 790ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-02-20 12:13:18,321  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-02-20 12:13:18,322  WARNING     [Vision] Page 8 failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-maverick-17b-128e-instruct` in organization `org_01kf36tbz1fpxsq3q35pzqa60s` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5971, Requested 105. Please try again in 760ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-02-20 12:13:20,051  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-20 12:13:20,054  INFO        [Vision] Page 10/Copy of IBMMaaS360_Technical_Support_Guide.pdf (796 chars)
+2026-02-20 12:13:24,815  INFO        text=30 table=9
+2026-02-20 12:13:25,080  INFO      Embedding 106 chunks ...
+2026-02-20 12:14:13,791  INFO        Embedded 20/106 ...
+2026-02-20 12:14:59,601  INFO        Embedded 40/106 ...
+2026-02-20 12:15:46,377  INFO        Embedded 60/106 ...
+2026-02-20 12:16:32,909  INFO        Embedded 80/106 ...
+2026-02-20 12:17:19,165  INFO        Embedded 100/106 ...
+2026-02-20 12:17:33,119  INFO      FAISS index: 106 vectors | PDFs: ['Copy of IBMMaaS360_Best_Practices_for_Policies.pdf', 'Copy of IBMMaaS360_Technical_Support_Guide.pdf']
+2026-02-20 12:17:33,124  INFO      Done. Total chunks: 106

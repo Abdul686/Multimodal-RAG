@@ -1,0 +1,101 @@
+[
+  {
+    "image_id": "a0f3ea89-cc06-45c3-ab8d-8300144adca3",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "width": 639,
+    "height": 229,
+    "entropy": 4.231,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\a0f3ea89-cc06-45c3-ab8d-8300144adca3.jpeg"
+  },
+  {
+    "image_id": "dadc9a99-5a5c-484a-aad8-2fee528d308d",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 7,
+    "width": 1002,
+    "height": 261,
+    "entropy": 4.341,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\dadc9a99-5a5c-484a-aad8-2fee528d308d.jpeg"
+  },
+  {
+    "image_id": "f51512ac-6cbf-4c20-8927-6df4d0df0a7d",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 9,
+    "width": 949,
+    "height": 514,
+    "entropy": 4.449,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\f51512ac-6cbf-4c20-8927-6df4d0df0a7d.jpeg"
+  },
+  {
+    "image_id": "49316b27-57e1-4936-a411-9b446e29b286",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 10,
+    "width": 282,
+    "height": 319,
+    "entropy": 6.477,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\49316b27-57e1-4936-a411-9b446e29b286.jpeg"
+  },
+  {
+    "image_id": "1ca679a4-625b-47fb-9387-9778c04db128",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "width": 499,
+    "height": 544,
+    "entropy": 3.841,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\1ca679a4-625b-47fb-9387-9778c04db128.jpeg"
+  },
+  {
+    "image_id": "d0035466-6e5d-44e6-a96c-ffb2051c12e3",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "width": 486,
+    "height": 489,
+    "entropy": 3.705,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\d0035466-6e5d-44e6-a96c-ffb2051c12e3.jpeg"
+  },
+  {
+    "image_id": "0feaf008-c510-42e0-a3ae-18a66c7d4e45",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 11,
+    "width": 739,
+    "height": 187,
+    "entropy": 3.819,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\0feaf008-c510-42e0-a3ae-18a66c7d4e45.jpeg"
+  },
+  {
+    "image_id": "f0959064-7c46-492a-9f88-34dcee0f5eef",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 12,
+    "width": 964,
+    "height": 446,
+    "entropy": 3.654,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\f0959064-7c46-492a-9f88-34dcee0f5eef.jpeg"
+  },
+  {
+    "image_id": "0756fa6b-7d22-4dc8-a7cc-1435d5da54ae",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 13,
+    "width": 983,
+    "height": 284,
+    "entropy": 4.091,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\0756fa6b-7d22-4dc8-a7cc-1435d5da54ae.jpeg"
+  },
+  {
+    "image_id": "2a45bf74-cd9e-430c-90b2-1a79c5a9e063",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "width": 983,
+    "height": 231,
+    "entropy": 5.303,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\2a45bf74-cd9e-430c-90b2-1a79c5a9e063.jpeg"
+  },
+  {
+    "image_id": "ee616403-c980-43ae-84bf-988e6e849bc0",
+    "source_pdf": "Copy of IBMMaaS360_Best_Practices_for_Policies.pdf",
+    "page": 14,
+    "width": 1020,
+    "height": 180,
+    "entropy": 5.063,
+    "path": "D:\\Desktop\\Multimodal RAG\\workspace_pipeline\\output\\images\\ee616403-c980-43ae-84bf-988e6e849bc0.jpeg"
+  }
+]

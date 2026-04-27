@@ -1,0 +1,8 @@
+there’s no single best algorithm that works well across diﬀerent problem domains.
+1.11
+The Relationship between Machine Learning and Other Fields
+1.11.1
+Machine Learning and Data Mining
+Data mining focuses on the discovery of patterns in datasets or “gaining knowledge and
+insights” from data – often, this involves a heavy focus on computational techniques, working
+with databases, etc (nowdays, the term is more or less synonymous to “data science”). We

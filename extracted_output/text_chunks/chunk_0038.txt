@@ -1,0 +1,13 @@
+Sebastian Raschka
+STAT479 FS18. L01: Intro to Machine Learning
+Page 21
+1.15
+Reading Assignments
+• Raschka and Mirjalili: Python Machine Learning, 2nd ed., Ch 1
+• Trevor Hastie, Robert Tibshirani, and Jerome Friedman: The Elements of Statistical
+Learning, Ch 01
+1.16
+Further Reading
+Optional reading beyond the scope of this class for those who are interested.
+• Statistical Modeling: The Two Cultures (2001) by Leo Breiman, https://projecteuclid.
+org/euclid.ss/1009213726

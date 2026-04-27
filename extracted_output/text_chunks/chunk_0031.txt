@@ -1,0 +1,20 @@
+mining is not “just” but also emphasis data processing, visualization, and tasks that are
+traditionally not categorized as “machine learning” (for example, association rule mining).
+1.11.2
+Machine Learning, AI, and Deep Learning
+Artiﬁcial intelligence (AI) was created as a subﬁeld of computer science focussing on solving
+tasks that humans are good at (for example, natural language processing, image recognition).
+Or in other words, the goal of AI is to mimick human intelligence.
+There are two subtypes of AI: Artiﬁcial general intelligence (AGI) and narrow AI. AGI refers
+to an intelligence that equals humans in several tasks, i.e., multi-purpose AI. In contrast,
+narrow AI is more narrowly focused on solving a particular task that humans are traditionally
+good at (e.g., playing a game, or driving a car – I would not go so far and refer to “image
+classiﬁcation” as AI).
+In general, AI can be approached in many ways.
+One approach is to write a computer
+program that implements a set of rules devised by domain experts. Now, hand-crafting rules
+can be very laborious and time consuming. The ﬁeld of machine learning then emerged as
+a subﬁeld of AI – it was concerned with the development of algorithms so that computers
+can automatically learn (predictive) models from data.
+Assume we want to develop a program that can recognize handwritten digits from images.
+One approach would be to look at all of these images and come up with a set of (nested) if-
